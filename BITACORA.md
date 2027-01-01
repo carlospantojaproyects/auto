@@ -15,9 +15,9 @@ Siguiente paso: probar 6 segundos con una sola imagen (cámara, paralaje, partí
 
 ## Decisiones vigentes
 - Primer guion: "¿Qué pasaría si ganas 10 millones de dólares en efectivo y tienes 48 horas?" (versión 3, unos 11.5 minutos).
-- Arte: muy parecido en estilo al video de referencia (personajes 2D con cel-shading, fondos con profundidad, luz cálida), con personajes y diseños propios.
-- Personajes: Nova, Teo, Morse, Byte, Lia y Nilo. No tienen boca.
-- Herramienta en prueba: Antigravity con HyperFrames, sin gastar.
+- Arte y personajes: dirección en revisión. El material anterior de `pruebas arte` es experimental/histórico y no debe tratarse como diseño aprobado; el usuario prevé reestructurarlo.
+- Los nombres y reglas visuales de los personajes de la etapa anterior no se consideran decisiones vigentes hasta nueva confirmación del usuario.
+- Herramientas de producción: Antigravity/HyperFrames fueron probados anteriormente; la configuración local Cline + Ollama se abandonó el 1 ene 2027.
 
 ## En evaluación (no decidido)
 - Formato de cómic animado: ilustraciones con cámara, capas y movimiento sutil, más 4 o 5 clips de video generado en momentos fuertes.
@@ -56,6 +56,22 @@ Siguiente paso: probar 6 segundos con una sola imagen (cámara, paralaje, partí
 - La carpeta `.thumbnails` y otros archivos auxiliares también requieren revisión para distinguir recursos útiles de archivos regenerables. No se eliminó nada.
 
 ## Dónde nos quedamos — actualización
+
+El repositorio está respaldado en GitHub y sincronizado con la computadora local del usuario. Se creó `PROTOCOLO.md` para establecer cómo colaboran los chats, el usuario y los agentes.
+
+La dirección artística y los personajes de la carpeta `pruebas arte` corresponden a una etapa anterior que el usuario no quiere conservar como dirección definitiva. El usuario prevé reestructurar el arte y los personajes. Por ahora, tratar ese material como experimental/histórico: no corregir fichas, no declarar diseños vigentes y no mover ni eliminar archivos.
+
+Pendiente de organización general del repositorio: definir qué documentación hace falta (README, estrategia, guiones, producción, herramientas y arquitectura técnica), inventariar el contenido existente y proponer una estructura antes de mover archivos. No crear carpetas ni reorganizar hasta que el usuario apruebe el plan.
+
+## Registro de sesión: prueba de agente local y retorno al flujo GitHub
+
+### 1 ene 2027 — Cline, Ollama y modelos locales
+- Se intentó configurar Cline en VS Code con Ollama para que un agente local pudiera leer y actualizar los archivos del repositorio sin pagar servicios de IA.
+- Se instaló y probó `qwen2.5-coder:7b`; el modelo respondió en Ollama, pero no consiguió utilizar correctamente las herramientas de Cline para leer los archivos del espacio de trabajo.
+- Se probó después `qwen3:8b`. Tampoco se logró que Cline leyera `PROTOCOLO.md` y `BITACORA.md`, aunque el usuario confirmó que ambos archivos existían en la carpeta local correcta.
+- Se comprobó que el repositorio local estaba limpio. Se ejecutó `git pull origin main` y Git descargó correctamente las actualizaciones de `BITACORA.md` y la creación de `PROTOCOLO.md` (avance de `8116c95` a `326e148`).
+- El usuario decidió abandonar esta configuración para no seguir invirtiendo tiempo. Se desinstaló Ollama y se eliminaron los modelos descargados; el usuario confirmó haber terminado la limpieza. Cline puede permanecer instalado, pero no forma parte del flujo acordado por ahora.
+- Decisión operativa: volver al flujo directo con GitHub. Las IA preparan y, cuando el usuario lo autorice, actualizan los archivos del repositorio; el usuario sincroniza su copia local con `git pull`. No volver a recomendar instalaciones o agentes locales de pago.
 La carpeta `pruebas arte` ya está respaldada en el repositorio privado de GitHub y ChatGPT pudo leer su estructura y algunos archivos. No se ha reorganizado ni modificado el proyecto original.
 
 Siguiente paso: revisar las fichas de los seis personajes en `pruebas arte/referencias/Personajes` y compararlas con las reglas visuales y las composiciones. Confirmar con el usuario las discrepancias —en particular la regla de no dibujar bocas— antes de cambiar archivos o declarar diseños como oficiales.
