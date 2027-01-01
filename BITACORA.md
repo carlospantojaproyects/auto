@@ -35,3 +35,30 @@ Siguiente paso: probar 6 segundos con una sola imagen (cámara, paralaje, partí
 - ¿Caben 11.5 minutos con este estilo en 14 horas semanales? Falta medirlo.
 - El plan original era de 8 minutos.
 - Había decidido automatizar hasta después de 3 videos hechos a mano.
+
+## Registro de sesión: centralización y primera revisión del repositorio
+
+### 1 ene 2027 — Carga inicial a GitHub
+- Se creó el repositorio privado `Primer-canal-auto` y se incorporó la carpeta completa `pruebas arte`, conservando su estructura original.
+- La carga quedó confirmada en GitHub. El repositorio contiene `README.md`, esta bitácora y la carpeta `pruebas arte`.
+- La carpeta incluye recursos en `assets`, composiciones HTML en `compositions`, referencias visuales en `referencias`, renders en `renders`, además de configuraciones e instrucciones de Antigravity/HyperFrames.
+- Se conservaron los videos de referencia y de prueba; el usuario confirmó que son necesarios y no deben excluirse.
+- Revisión de los 15 archivos más grandes: el mayor es `referencias/escenas/refencia.mp4` con 6.09 MB. No se identificaron archivos cercanos al límite de 100 MB de GitHub; no se requiere Git LFS por los tamaños revisados.
+- Búsqueda de carpetas con nombres `node_modules`, `.cache`, `cache`, `temp` y `tmp`: no devolvió resultados.
+- Búsqueda de nombres de archivo que incluyeran `.env`, `secret`, `credential`, `token`, `password` o `api.key`: no devolvió resultados. Esta comprobación fue solo por nombre y no garantiza que no haya secretos dentro de otros archivos; revisar antes de ampliar el repositorio o compartirlo.
+
+### 1 ene 2027 — Primera inspección del contenido
+- Se identificaron `AGENTS.md`, `CLAUDE.md`, `package.json`, `hyperframes.json` y `skills-lock.json` dentro de `pruebas arte`.
+- `AGENTS.md` y `CLAUDE.md` parecen contener instrucciones muy similares. Conviene mantenerlos sincronizados si ambos se necesitan para distintos agentes; todavía no se modificaron.
+- La configuración revisada indica uso de HyperFrames 0.10.85 y composiciones HTML con GSAP, en formato 1920 × 1080.
+- Se observó una posible contradicción que requiere validación del usuario: la bitácora dice que los personajes no tienen boca, pero en la composición `shot5-chariot.html` aparece una boca dibujada en Teo. No cambiar diseños hasta confirmar cuál regla/diseño es el aprobado.
+- `.hyperframes/video-state.json` contiene rutas locales de Windows asociadas al entorno de trabajo. No se modificó; evaluar si ese estado debe permanecer versionado o documentarse de forma portable.
+- La carpeta `.thumbnails` y otros archivos auxiliares también requieren revisión para distinguir recursos útiles de archivos regenerables. No se eliminó nada.
+
+## Dónde nos quedamos — actualización
+La carpeta `pruebas arte` ya está respaldada en el repositorio privado de GitHub y ChatGPT pudo leer su estructura y algunos archivos. No se ha reorganizado ni modificado el proyecto original.
+
+Siguiente paso: revisar las fichas de los seis personajes en `pruebas arte/referencias/Personajes` y compararlas con las reglas visuales y las composiciones. Confirmar con el usuario las discrepancias —en particular la regla de no dibujar bocas— antes de cambiar archivos o declarar diseños como oficiales.
+
+Después, revisar qué archivos de estado, miniaturas y configuraciones son necesarios para reproducir el proyecto en otra computadora. Mantener intacta la estructura hasta acordar cualquier cambio.
+
