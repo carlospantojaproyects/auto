@@ -1,0 +1,136 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #ffb866;
+    }
+    #cam-2 {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      transform-origin: 48% 52%;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    #flash-in-2 {
+      opacity: 0;
+      background: #fff6de;
+    }
+  </style>
+
+  <div id="root" data-composition-id="shot2-gate" data-start="0" data-duration="1.0" data-width="1920" data-height="1080">
+    <div id="cam-2">
+      <!-- Cielo atardecer cálido + sol -->
+      <svg class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#8b5a5a" />
+            <stop offset="42%" stop-color="#e4874b" />
+            <stop offset="100%" stop-color="#ffcf78" />
+          </linearGradient>
+          <radialGradient id="sun2" cx="38%" cy="38%" r="42%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="22%" stop-color="#ffeaa8" />
+            <stop offset="55%" stop-color="#ffb14e" stop-opacity="0.55" />
+            <stop offset="100%" stop-color="#ff9933" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="1920" height="680" fill="url(#sky2)" />
+        <rect width="1920" height="720" fill="url(#sun2)" />
+
+        <!-- Gradas del coliseo 2D por capas -->
+        <path d="M 0 320 Q 960 470 1920 270 L 1920 620 L 0 620 Z" fill="#6f4d44" />
+        <path d="M 0 390 Q 960 510 1920 350 L 1920 620 L 0 620 Z" fill="#8d624d" opacity="0.7" />
+        <!-- Toldos superiores -->
+        <path d="M 0 140 Q 240 280 520 290 L 520 360 Q 240 340 0 240 Z" fill="#5e3e36" />
+        <path d="M 1920 90 Q 1600 240 1320 270 L 1320 340 Q 1600 300 1920 200 Z" fill="#5e3e36" />
+
+        <!-- Suelo de arena cálido -->
+        <rect y="580" width="1920" height="500" fill="#c98e5b" />
+        <ellipse cx="920" cy="700" rx="900" ry="220" fill="#f3b26a" opacity="0.45" />
+      </svg>
+
+      <!-- Carroza simple original con 2 caballos al fondo -->
+      <svg id="bg-chariot-2" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(880, 560) scale(0.42)">
+          <!-- Sombra -->
+          <ellipse cx="140" cy="210" rx="220" ry="28" fill="#4b2f24" opacity="0.55" />
+          <!-- Carroza simple -->
+          <path d="M 40 70 L 240 70 L 260 155 L 30 155 Z" fill="#a81c24" stroke="#090812" stroke-width="10" />
+          <circle cx="80" cy="165" r="46" fill="#5c3924" stroke="#090812" stroke-width="10" />
+          <circle cx="220" cy="165" r="46" fill="#5c3924" stroke="#090812" stroke-width="10" />
+          <!-- 2 Caballos simples -->
+          <path d="M -80 85 Q -20 40 35 80 L 25 145 L -90 145 Z" fill="#4a2b1c" stroke="#090812" stroke-width="10" />
+          <path d="M -135 55 Q -100 10 -60 55 L -75 110 L -130 95 Z" fill="#4a2b1c" stroke="#090812" stroke-width="10" />
+          <path d="M 10 95 Q 70 50 120 90 L 110 150 L 0 150 Z" fill="#5a3522" stroke="#090812" stroke-width="10" />
+          <path d="M -40 65 Q -5 20 35 65 L 20 115 L -35 100 Z" fill="#5a3522" stroke="#090812" stroke-width="10" />
+        </g>
+      </svg>
+
+      <!-- Muro de salida del túnel en los laterales (enmarcando) -->
+      <svg class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0" y="0" width="420" height="1080" fill="#4d352e" stroke="#181212" stroke-width="12" />
+        <rect x="1500" y="0" width="420" height="1080" fill="#3a2824" stroke="#181212" stroke-width="12" />
+        <rect x="350" y="0" width="90" height="1080" fill="#2c1e1c" />
+        <rect x="1480" y="0" width="90" height="1080" fill="#241918" />
+      </svg>
+
+      <!-- Nova de espaldas (pose fija fuerte) cruzando hacia la arena -->
+      <svg id="nova-back-2" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(650, 410)">
+          <ellipse cx="145" cy="560" rx="115" ry="24" fill="#3d231b" opacity="0.55" />
+          <!-- Piernas pantalón gris + botas -->
+          <rect x="92" y="395" width="42" height="130" rx="12" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <rect x="154" y="395" width="42" height="130" rx="12" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <rect x="86" y="495" width="52" height="58" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <rect x="150" y="495" width="52" height="58" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <!-- Chaqueta magenta trasera -->
+          <path d="M 65 250 Q 145 225 225 250 L 245 405 L 45 405 Z" fill="#C90070" stroke="#090812" stroke-width="10" stroke-linejoin="round" />
+          <!-- Guantes oscuros -->
+          <circle cx="48" cy="402" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <circle cx="242" cy="402" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <!-- Cabeza trasera y coleta alta -->
+          <circle cx="145" cy="155" r="95" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <path d="M 145 70 C 140 -20, 235 -60, 305 -15 C 350 20, 345 140, 290 190 C 245 230, 175 180, 145 70 Z" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <ellipse cx="155" cy="68" rx="26" ry="14" fill="#1030A9" stroke="#090812" stroke-width="8" />
+        </g>
+      </svg>
+
+      <!-- Polvo y líneas de velocidad radiales -->
+      <svg id="speed-2" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#ffffff" opacity="0.9">
+          <polygon points="0,80 310,210 0,115" />
+          <polygon points="0,280 260,360 0,315" />
+          <polygon points="0,680 290,620 0,720" />
+          <polygon points="0,920 340,790 0,965" />
+          <polygon points="1920,110 1580,230 1920,145" />
+          <polygon points="1920,340 1650,400 1920,375" />
+          <polygon points="1920,730 1620,660 1920,770" />
+          <polygon points="1920,940 1560,810 1920,985" />
+        </g>
+      </svg>
+    </div>
+
+    <div id="flash-in-2" class="layer"></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#flash-in-2", { opacity: 0.95 }, { opacity: 0, duration: 0.16, ease: "power2.out" }, 0);
+    tl.fromTo("#cam-2", { scale: 1 }, { scale: 1.38, duration: 1.0, ease: "power2.in" }, 0);
+    tl.fromTo("#bg-chariot-2", { scale: 0.85, x: 40, y: 10 }, { scale: 1.45, x: -30, y: 20, duration: 1.0, ease: "power2.in" }, 0);
+    tl.fromTo("#nova-back-2", { x: 0, y: 0, scale: 1 }, { x: 35, y: 20, scale: 1.08, duration: 1.0, ease: "power1.in" }, 0);
+    tl.fromTo("#speed-2", { scale: 1.15, opacity: 0.95 }, { scale: 0.95, opacity: 0.6, duration: 1.0, ease: "none" }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["shot2-gate"] = tl;
+    tl.seek(0);
+  </script>
+</template>

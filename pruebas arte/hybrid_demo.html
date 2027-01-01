@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Nova & Teo — Demo Híbrida</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #1a1414;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .scene {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+      .layer {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #s1-bg { object-fit: cover; filter: blur(4px) brightness(0.9); }
+      #s1-bars { filter: blur(11px); }
+      #s1-flash { opacity: 0; background: #fff6dc; }
+      #s2-scene, #s3-scene { opacity: 0; }
+      #s2-bg { object-fit: cover; }
+      #s3-bg { object-fit: cover; filter: blur(5px) brightness(0.92); }
+      .vignette {
+        background: radial-gradient(ellipse 84% 88% at 50% 50%, rgba(0, 0, 0, 0) 56%, rgba(10, 7, 8, 0.45) 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="hybrid-demo"
+      data-start="0"
+      data-duration="2.6"
+      data-width="1920"
+      data-height="1080"
+      data-fps="24"
+    >
+      <!-- TOMA 1 (0.0 - 0.6s): Celda con Nova -->
+      <div id="s1-scene" class="scene clip" data-start="0" data-duration="0.6" data-track-index="0" data-layout-allow-overlap="true">
+        <div id="s1-cam" class="layer">
+          <img id="s1-bg" class="layer" src="assets/bg_celda.jpg" />
+          <img id="s1-nova" class="layer" src="assets/nova_closeup.png" style="object-fit: contain;" />
+          <svg id="s1-bars" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+            <rect x="65" y="-30" width="56" height="1140" fill="#171212" />
+            <rect x="315" y="-30" width="44" height="1140" fill="#171212" />
+            <rect x="-30" y="135" width="445" height="44" fill="#171212" />
+            <rect x="-30" y="885" width="445" height="48" fill="#171212" />
+            <rect x="1575" y="-30" width="44" height="1140" fill="#171212" />
+            <rect x="1805" y="-30" width="56" height="1140" fill="#171212" />
+            <rect x="1505" y="135" width="445" height="44" fill="#171212" />
+            <rect x="1505" y="885" width="445" height="48" fill="#171212" />
+          </svg>
+        </div>
+        <div class="layer vignette"></div>
+        <div id="s1-flash" class="layer"></div>
+      </div>
+
+      <!-- TOMA 2 (0.6 - 1.8s): Coliseo + Nova de espaldas + Carroza cruzando -->
+      <div id="s2-scene" class="scene clip" data-start="0.6" data-duration="1.2" data-track-index="0" data-layout-allow-overlap="true">
+        <div id="s2-cam" class="layer">
+          <img id="s2-bg" class="layer" src="assets/bg_coliseo.jpg" />
+          <img id="s2-chariot" class="layer" src="assets/chariot_side.png" style="object-fit: contain;" />
+          <img id="s2-nova" class="layer" src="assets/nova_back.png" style="object-fit: contain;" />
+          <svg id="s2-speed" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#ffffff" opacity="0.75">
+              <polygon points="0,80 310,210 0,115" />
+              <polygon points="0,280 260,360 0,315" />
+              <polygon points="0,680 290,620 0,720" />
+              <polygon points="0,920 340,790 0,965" />
+              <polygon points="1920,110 1580,230 1920,145" />
+              <polygon points="1920,340 1650,400 1920,375" />
+              <polygon points="1920,730 1620,660 1920,770" />
+              <polygon points="1920,940 1560,810 1920,985" />
+            </g>
+          </svg>
+        </div>
+        <div class="layer vignette"></div>
+      </div>
+
+      <!-- TOMA 3 (1.8 - 2.6s): Teo con escudo en primer plano -->
+      <div id="s3-scene" class="scene clip" data-start="1.8" data-duration="0.8" data-track-index="0" data-layout-allow-overlap="true">
+        <div id="s3-cam" class="layer">
+          <img id="s3-bg" class="layer" src="assets/bg_coliseo.jpg" />
+          <img id="s3-teo" class="layer" src="assets/teo_shield.png" style="object-fit: contain;" />
+          <svg class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#ffffff" opacity="0.45">
+              <polygon points="0,120 210,200 0,145" />
+              <polygon points="0,880 230,800 0,910" />
+              <polygon points="1920,140 1700,210 1920,165" />
+              <polygon points="1920,890 1690,810 1920,920" />
+            </g>
+          </svg>
+        </div>
+        <div class="layer vignette"></div>
+      </div>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      // Toma 1
+      tl.fromTo("#s1-cam", { scale: 1 }, { scale: 1.07, duration: 0.5, ease: "power1.out" }, 0);
+      tl.to("#s1-flash", { opacity: 0.95, duration: 0.08, ease: "power3.in" }, 0.52);
+
+      // Toma 2
+      tl.set("#s1-scene", { autoAlpha: 0 }, 0.6);
+      tl.set("#s2-scene", { autoAlpha: 1 }, 0.6);
+      tl.fromTo("#s2-cam", { scale: 1.02 }, { scale: 1.24, duration: 1.2, ease: "power2.in" }, 0.6);
+      tl.fromTo("#s2-chariot", { x: 640, y: 70, scale: 0.58 }, { x: -580, y: 70, scale: 0.62, duration: 1.2, ease: "none" }, 0.6);
+      tl.fromTo("#s2-nova", { x: -240, y: 120, scale: 0.85 }, { x: -210, y: 115, scale: 0.92, duration: 1.2, ease: "power1.in" }, 0.6);
+
+      // Toma 3
+      tl.set("#s2-scene", { autoAlpha: 0 }, 1.8);
+      tl.set("#s3-scene", { autoAlpha: 1 }, 1.8);
+      tl.fromTo("#s3-cam", { scale: 1 }, { scale: 1.15, duration: 0.8, ease: "power1.in" }, 1.8);
+      tl.fromTo("#s3-teo", { y: 40, scale: 0.95 }, { y: 20, scale: 1.05, duration: 0.8, ease: "power1.in" }, 1.8);
+      tl.to("#s3-cam", { x: -6, y: 4, duration: 0.07 }, 2.15);
+      tl.to("#s3-cam", { x: 7, y: -5, duration: 0.07 }, 2.22);
+      tl.to("#s3-cam", { x: -9, y: 6, duration: 0.07 }, 2.29);
+      tl.to("#s3-cam", { x: 8, y: -4, duration: 0.07 }, 2.36);
+      tl.to("#s3-cam", { x: 0, y: 0, duration: 0.1 }, 2.43);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["hybrid-demo"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

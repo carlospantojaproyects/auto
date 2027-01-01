@@ -1,0 +1,139 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #e89e5c;
+    }
+    #cam-3 {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      transform-origin: 50% 45%;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+
+  <div id="root" data-composition-id="shot3-jump" data-start="0" data-duration="0.8" data-width="1920" data-height="1080">
+    <div id="cam-3">
+      <!-- Fondo 2D del coliseo al atardecer -->
+      <svg class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9e625b" />
+            <stop offset="55%" stop-color="#eb9354" />
+            <stop offset="100%" stop-color="#ffd582" />
+          </linearGradient>
+          <radialGradient id="sun3" cx="78%" cy="56%" r="36%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="28%" stop-color="#ffe7a3" />
+            <stop offset="100%" stop-color="#ffaa4c" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="1920" height="700" fill="url(#sky3)" />
+        <rect width="1920" height="760" fill="url(#sun3)" />
+        <path d="M 0 160 L 1920 500 L 1920 740 L 0 740 Z" fill="#704d46" />
+        <path d="M 0 240 L 1920 540 L 1920 740 L 0 740 Z" fill="#8d6452" opacity="0.7" />
+        <path d="M 0 40 L 1060 290 L 1000 370 L 0 180 Z" fill="#5e3e37" />
+        <rect y="680" width="1920" height="400" fill="#c78b58" />
+      </svg>
+
+      <!-- Nubes de polvo en el suelo -->
+      <svg id="dust-3" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#f7d3a3" opacity="0.45">
+          <ellipse cx="420" cy="830" rx="280" ry="70" />
+          <ellipse cx="880" cy="860" rx="340" ry="85" />
+          <ellipse cx="1420" cy="820" rx="300" ry="75" />
+        </g>
+      </svg>
+
+      <!-- Carroza simple + 2 caballos cruzando de derecha a izquierda -->
+      <svg id="chariot-3" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(380, 490)">
+          <!-- Caballo 1 -->
+          <path d="M 60 210 Q 170 110 340 165 L 330 270 L 100 280 Z" fill="#3a2216" stroke="#090812" stroke-width="10" />
+          <path d="M -30 130 Q 30 35 125 110 L 95 205 L -15 185 Z" fill="#3a2216" stroke="#090812" stroke-width="10" />
+          <path d="M 105 270 L 55 375 M 165 270 L 145 385 M 280 265 L 340 375" stroke="#090812" stroke-width="18" stroke-linecap="round" />
+          <!-- Lanza de carroza -->
+          <line x1="250" y1="220" x2="540" y2="255" stroke="#6d4728" stroke-width="16" />
+          <!-- Cuerpo carroza -->
+          <path d="M 490 120 L 760 120 L 790 275 L 470 275 Z" fill="#b31b26" stroke="#090812" stroke-width="10" />
+          <rect x="480" y="105" width="290" height="28" rx="8" fill="#d99a3d" stroke="#090812" stroke-width="8" />
+          <!-- Ruedas -->
+          <circle cx="570" cy="295" r="88" fill="none" stroke="#4d2f1a" stroke-width="20" />
+          <circle cx="570" cy="295" r="88" fill="none" stroke="#090812" stroke-width="6" />
+          <circle cx="740" cy="295" r="88" fill="none" stroke="#4d2f1a" stroke-width="20" />
+          <circle cx="740" cy="295" r="88" fill="none" stroke="#090812" stroke-width="6" />
+        </g>
+      </svg>
+
+      <!-- Nova en pose fija fuerte de salto aéreo (sin boca) -->
+      <svg id="nova-jump-3" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(740, 120)">
+          <!-- Coleta arqueada atrás -->
+          <path d="M 215 110 C 265 20, 395 10, 425 115 C 445 190, 370 250, 305 220 C 255 195, 240 140, 215 110 Z" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <!-- Piernas recogidas de salto -->
+          <path d="M 155 360 L 95 450 L 140 480 L 195 395 Z" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <path d="M 235 360 L 305 445 L 260 478 L 195 395 Z" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <rect x="85" y="445" width="60" height="44" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <rect x="255" y="445" width="60" height="44" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <!-- Top blanco + chaqueta magenta -->
+          <rect x="155" y="255" width="85" height="115" fill="#F7F5F2" stroke="#090812" stroke-width="9" />
+          <path d="M 110 245 L 168 245 L 162 375 L 95 365 Z" fill="#C90070" stroke="#090812" stroke-width="10" />
+          <path d="M 228 245 L 285 245 L 300 365 L 232 375 Z" fill="#92004F" stroke="#090812" stroke-width="10" />
+          <!-- Brazos abiertos en equilibrio -->
+          <path d="M 112 262 L 32 220 L 45 268 L 112 298 Z" fill="#C90070" stroke="#090812" stroke-width="9" />
+          <circle cx="28" cy="240" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <path d="M 284 262 L 365 215 L 352 265 L 284 298 Z" fill="#92004F" stroke="#090812" stroke-width="9" />
+          <circle cx="368" cy="238" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <!-- Cabeza -->
+          <ellipse cx="198" cy="175" rx="98" ry="90" fill="#D9A77F" stroke="#090812" stroke-width="10" />
+          <path d="M 100 160 C 102 98, 145 78, 198 78 C 252 78, 294 98, 296 160 C 265 130, 232 118, 198 118 C 164 118, 132 130, 100 160 Z" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <!-- Ojos determinación + cejas inclinadas, sin boca -->
+          <ellipse cx="164" cy="188" rx="24" ry="25" fill="#FFFFFF" stroke="#090812" stroke-width="7" />
+          <circle cx="166" cy="190" r="7" fill="#090812" />
+          <ellipse cx="232" cy="188" rx="24" ry="25" fill="#FFFFFF" stroke="#090812" stroke-width="7" />
+          <circle cx="234" cy="190" r="7" fill="#090812" />
+          <rect x="134" y="142" width="48" height="14" rx="4" transform="rotate(14 158 149)" fill="#171216" />
+          <rect x="214" y="142" width="48" height="14" rx="4" transform="rotate(-14 238 149)" fill="#171216" />
+          <g fill="#B94A57">
+            <circle cx="128" cy="215" r="3.5" /><circle cx="138" cy="222" r="3.5" />
+            <circle cx="268" cy="215" r="3.5" /><circle cx="258" cy="222" r="3.5" />
+          </g>
+        </g>
+      </svg>
+
+      <!-- Líneas de velocidad -->
+      <svg id="speed-3" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#ffffff" stroke-width="6" opacity="0.65" stroke-linecap="round">
+          <line x1="120" y1="740" x2="540" y2="740" />
+          <line x1="1380" y1="680" x2="1840" y2="680" />
+          <line x1="880" y1="100" x2="880" y2="210" />
+          <line x1="1030" y1="90" x2="1030" y2="190" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cam-3", { scale: 0.96, y: 20 }, { scale: 1.09, y: -25, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo("#nova-jump-3", { y: 45, scale: 0.94 }, { y: -25, scale: 1.04, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo("#chariot-3", { x: 520 }, { x: -640, duration: 0.8, ease: "none" }, 0);
+    tl.fromTo("#dust-3", { x: 180, opacity: 0.3 }, { x: -220, opacity: 0.65, duration: 0.8, ease: "none" }, 0);
+    tl.to("#cam-3", { x: -10, duration: 0.05 }, 0.36);
+    tl.to("#cam-3", { x: 10, duration: 0.05 }, 0.41);
+    tl.to("#cam-3", { x: 0, duration: 0.06 }, 0.46);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["shot3-jump"] = tl;
+    tl.seek(0);
+  </script>
+</template>

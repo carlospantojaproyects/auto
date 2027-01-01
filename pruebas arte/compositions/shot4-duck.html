@@ -1,0 +1,113 @@
+<template>
+  <style>
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #d89054;
+    }
+    #cam-4 {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      transform-origin: 50% 62%;
+    }
+    .layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+  </style>
+
+  <div id="root" data-composition-id="shot4-duck" data-start="0" data-duration="0.8" data-width="1920" data-height="1080">
+    <div id="cam-4">
+      <svg class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9e625b" />
+            <stop offset="55%" stop-color="#eb9354" />
+            <stop offset="100%" stop-color="#ffd582" />
+          </linearGradient>
+          <radialGradient id="sun4" cx="72%" cy="46%" r="34%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="28%" stop-color="#ffe7a3" />
+            <stop offset="100%" stop-color="#ffaa4c" stop-opacity="0" />
+          </radialGradient>
+        </defs>
+        <rect width="1920" height="650" fill="url(#sky4)" />
+        <rect width="1920" height="720" fill="url(#sun4)" />
+        <path d="M 0 210 Q 960 350 1920 200 L 1920 650 L 0 650 Z" fill="#6f4c45" />
+        <path d="M 0 280 Q 960 400 1920 270 L 1920 650 L 0 650 Z" fill="#8d624d" opacity="0.7" />
+        <rect y="620" width="1920" height="460" fill="#c78b58" />
+        <ellipse cx="960" cy="895" rx="260" ry="38" fill="#5b3928" opacity="0.45" />
+      </svg>
+
+      <!-- Estela curva de peligro pasando por encima -->
+      <svg id="slash-4" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <path d="M -80 340 Q 960 110 2000 320" fill="none" stroke="#fff3d6" stroke-width="26" opacity="0.75" stroke-linecap="round" />
+        <path d="M -60 400 Q 960 185 1980 385" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.85" stroke-linecap="round" />
+      </svg>
+
+      <!-- Nova en pose fija fuerte agachada en guardia baja (sin boca) -->
+      <svg id="nova-duck-4" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(710, 420)">
+          <!-- Coleta extendida por inercia -->
+          <path d="M 270 110 C 370 40, 515 70, 535 165 C 550 235, 470 285, 405 245 C 350 210, 315 150, 270 110 Z" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <!-- Piernas flexionadas bajas -->
+          <path d="M 130 330 L 60 435 L 135 455 L 185 370 Z" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <path d="M 265 330 L 340 435 L 265 455 L 215 370 Z" fill="#B9B7B9" stroke="#090812" stroke-width="10" />
+          <rect x="48" y="425" width="76" height="48" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <rect x="275" y="425" width="76" height="48" rx="10" fill="#291A19" stroke="#090812" stroke-width="10" />
+          <!-- Torso agachado con chaqueta magenta -->
+          <path d="M 105 215 Q 200 185 295 215 L 315 345 L 85 345 Z" fill="#C90070" stroke="#090812" stroke-width="10" />
+          <rect x="168" y="218" width="64" height="125" fill="#F7F5F2" stroke="#090812" stroke-width="8" />
+          <!-- Brazos en guardia baja -->
+          <path d="M 95 235 L 15 305 L 48 340 L 118 275 Z" fill="#C90070" stroke="#090812" stroke-width="10" />
+          <circle cx="24" cy="328" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <path d="M 305 235 L 385 305 L 352 340 L 282 275 Z" fill="#92004F" stroke="#090812" stroke-width="10" />
+          <circle cx="376" cy="328" r="24" fill="#24191D" stroke="#090812" stroke-width="8" />
+          <!-- Cabeza -->
+          <ellipse cx="200" cy="145" rx="98" ry="88" fill="#D9A77F" stroke="#090812" stroke-width="10" />
+          <path d="M 102 130 C 104 68, 148 48, 200 48 C 252 48, 296 68, 298 130 C 266 100, 234 88, 200 88 C 166 88, 134 100, 102 130 Z" fill="#1649F5" stroke="#090812" stroke-width="10" />
+          <!-- Ojos alerta + cejas bajas, sin boca -->
+          <ellipse cx="164" cy="158" rx="24" ry="23" fill="#FFFFFF" stroke="#090812" stroke-width="7" />
+          <circle cx="170" cy="156" r="7" fill="#090812" />
+          <ellipse cx="236" cy="158" rx="24" ry="23" fill="#FFFFFF" stroke="#090812" stroke-width="7" />
+          <circle cx="242" cy="156" r="7" fill="#090812" />
+          <rect x="134" y="114" width="48" height="14" rx="4" transform="rotate(12 158 121)" fill="#171216" />
+          <rect x="218" y="114" width="48" height="14" rx="4" transform="rotate(-12 242 121)" fill="#171216" />
+          <g fill="#B94A57">
+            <circle cx="130" cy="184" r="3.5" /><circle cx="140" cy="191" r="3.5" />
+            <circle cx="270" cy="184" r="3.5" /><circle cx="260" cy="191" r="3.5" />
+          </g>
+        </g>
+      </svg>
+
+      <!-- Explosión de polvo en los pies -->
+      <svg id="dust-4" class="layer" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+        <g fill="#f7d6a8" opacity="0.68">
+          <ellipse cx="640" cy="870" rx="140" ry="52" />
+          <ellipse cx="1270" cy="870" rx="150" ry="55" />
+          <ellipse cx="960" cy="910" rx="240" ry="45" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cam-4", { scale: 1, y: -60 }, { scale: 1.14, y: 10, duration: 0.8, ease: "power3.out" }, 0);
+    tl.fromTo("#nova-duck-4", { y: -90 }, { y: 18, duration: 0.25, ease: "power3.in" }, 0);
+    tl.to("#cam-4", { x: -16, y: 24, duration: 0.05 }, 0.24);
+    tl.to("#cam-4", { x: 14, y: -8, duration: 0.05 }, 0.29);
+    tl.to("#cam-4", { x: 0, y: 10, duration: 0.08 }, 0.34);
+    tl.fromTo("#dust-4", { scale: 0.6, opacity: 0 }, { scale: 1.25, opacity: 0.72, duration: 0.45, ease: "power2.out" }, 0.22);
+    tl.fromTo("#slash-4", { x: -320, opacity: 0.9 }, { x: 320, opacity: 0.15, duration: 0.55, ease: "power2.out" }, 0.05);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["shot4-duck"] = tl;
+    tl.seek(0);
+  </script>
+</template>

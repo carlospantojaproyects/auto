@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "historyId": "a5b67971-54c4-4b2a-a699-bef3e97b91d4",
+  "currentRevision": "d5f204f6-05c9-4f41-af8a-30b34dc0638a",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "e0ca2c8b1a98bfd13169db9303f6c27dfb52ec440636cf305926904965c17965",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e0\\e0ca2c8b1a98bfd13169db9303f6c27dfb52ec440636cf305926904965c17965"
+    },
+    "meta.json": {
+      "hash": "fae09751d932c142c6441024eb71616a30f5a60c66b6299edb2bae580b53cbf3",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\fa\\fae09751d932c142c6441024eb71616a30f5a60c66b6299edb2bae580b53cbf3"
+    },
+    "package.json": {
+      "hash": "ad6e5afe9c3eedbc59ea920e5b6746d57887675f6f8010705504a7807a08d299",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\ad\\ad6e5afe9c3eedbc59ea920e5b6746d57887675f6f8010705504a7807a08d299"
+    },
+    "skills-lock.json": {
+      "hash": "57fb98d9833093de227a26c2f82e429b0edcf4e73b5f0bfe7a9fd38436ec1c56",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\57\\57fb98d9833093de227a26c2f82e429b0edcf4e73b5f0bfe7a9fd38436ec1c56"
+    },
+    "referencias/escenas/refencia.mp4": {
+      "hash": "35eae2f8416f0a4d0fe480f4bfefbf6d310f671e12022a6ca4dd9e6cc2d1351e",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\35\\35eae2f8416f0a4d0fe480f4bfefbf6d310f671e12022a6ca4dd9e6cc2d1351e"
+    },
+    "referencias/Personajes/ficha_personaje_byte.md": {
+      "hash": "9dd9c7ebdbb4c6aceb34292bc427c20e89cc09df6bdc53279f509dae2e22f699",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\9d\\9dd9c7ebdbb4c6aceb34292bc427c20e89cc09df6bdc53279f509dae2e22f699"
+    },
+    "referencias/Personajes/ficha_personaje_lia.md": {
+      "hash": "66a4318fdf7fbf10d0556ef9e6a428859f5e40d0b65f975ab05182ae40562720",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\66\\66a4318fdf7fbf10d0556ef9e6a428859f5e40d0b65f975ab05182ae40562720"
+    },
+    "referencias/Personajes/ficha_personaje_milo.md": {
+      "hash": "3713d91953785cf4320d800c6709f0a274857b842b66fa92e4e8cd1683729cb5",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\37\\3713d91953785cf4320d800c6709f0a274857b842b66fa92e4e8cd1683729cb5"
+    },
+    "referencias/Personajes/ficha_personaje_morse.md": {
+      "hash": "967f65aa74aabd02437944be43eb364894c81d301b546290f031eed1fc559372",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\96\\967f65aa74aabd02437944be43eb364894c81d301b546290f031eed1fc559372"
+    },
+    "referencias/Personajes/ficha_personaje_nova.md": {
+      "hash": "850bb705df1428f7149acc8f06026ede637a8aeb4dc9c08b99d93bbaee94a0d2",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\85\\850bb705df1428f7149acc8f06026ede637a8aeb4dc9c08b99d93bbaee94a0d2"
+    },
+    "referencias/Personajes/ficha_personaje_teo.md": {
+      "hash": "ed8d402165dd91357d361b0c450b189991d4b5fd9e73fe45f2120cb483d1dcb6",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\ed\\ed8d402165dd91357d361b0c450b189991d4b5fd9e73fe45f2120cb483d1dcb6"
+    },
+    "referencias/Personajes/personaje byte.png": {
+      "hash": "e4588d9f4013fb609da7e7f569d170847ef9ed4e589772a055f4baa1ab4f9ee3",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e4\\e4588d9f4013fb609da7e7f569d170847ef9ed4e589772a055f4baa1ab4f9ee3"
+    },
+    "referencias/Personajes/personaje lia.png": {
+      "hash": "f17287401055a6592a1f8f29bf9422f2866ec1447f809dc7f930da83b40f540a",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\f1\\f17287401055a6592a1f8f29bf9422f2866ec1447f809dc7f930da83b40f540a"
+    },
+    "referencias/Personajes/personaje morse.png": {
+      "hash": "159768b836e3228749f2a752446d3743e65d49d9c790eff9ff0913c756e8de3d",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\15\\159768b836e3228749f2a752446d3743e65d49d9c790eff9ff0913c756e8de3d"
+    },
+    "referencias/Personajes/personaje nilo.png": {
+      "hash": "5c278c4f51d52e55f7233f629f6e65501ce46ae0f35e4da6f3f574a3b4dd987f",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\5c\\5c278c4f51d52e55f7233f629f6e65501ce46ae0f35e4da6f3f574a3b4dd987f"
+    },
+    "referencias/Personajes/personaje nova.png": {
+      "hash": "0ea686366a19984e40f8cd58a47e410673e09816c6325201063b27a9491f8850",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\0e\\0ea686366a19984e40f8cd58a47e410673e09816c6325201063b27a9491f8850"
+    },
+    "referencias/Personajes/personaje teo.png": {
+      "hash": "99f04e13e337c2afa32419340a584ef3d02d6ba41cadccc176fc8cf415b1a203",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\99\\99f04e13e337c2afa32419340a584ef3d02d6ba41cadccc176fc8cf415b1a203"
+    },
+    "compositions/shot1-cell.html": {
+      "hash": "f617e89fb2a4dcb80f9f39b2d3b58166c341374a9500c4daab6bb4bc6e20ae04",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\f6\\f617e89fb2a4dcb80f9f39b2d3b58166c341374a9500c4daab6bb4bc6e20ae04"
+    },
+    "compositions/shot2-gate.html": {
+      "hash": "99d6209d9f0ca39faddd64a36984ec7aa3b7e91eec6cf6499095ad816fb51b0a",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\99\\99d6209d9f0ca39faddd64a36984ec7aa3b7e91eec6cf6499095ad816fb51b0a"
+    },
+    "compositions/shot3-jump.html": {
+      "hash": "28363b53543eba52c87a74ffa576ce31848fb68a1e419aba96f4b1b52d23a140",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\28\\28363b53543eba52c87a74ffa576ce31848fb68a1e419aba96f4b1b52d23a140"
+    },
+    "compositions/shot4-duck.html": {
+      "hash": "09702c413cf2ac9ecf6f6d0c01b21a8a267ba3fbe20bfed29dfb0174ff5ccd63",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\09\\09702c413cf2ac9ecf6f6d0c01b21a8a267ba3fbe20bfed29dfb0174ff5ccd63"
+    },
+    "compositions/shot5-chariot.html": {
+      "hash": "59b18c0dff99580fcb77692c9231b0221174261c756c0e59241ca159eb212ac6",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\59\\59b18c0dff99580fcb77692c9231b0221174261c756c0e59241ca159eb212ac6"
+    },
+    "compositions/shot6-impact.html": {
+      "hash": "1d6cfd7a4c89b33a18a179e06453a445be79311eb4ede5cd839c633d5854b97a",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\1d\\1d6cfd7a4c89b33a18a179e06453a445be79311eb4ede5cd839c633d5854b97a"
+    },
+    "assets/bg_celda.jpg": {
+      "hash": "2ac3be91c2773212cad05f412a2fa308a7cc6e6568484e30ab108225f59a8349",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\2a\\2ac3be91c2773212cad05f412a2fa308a7cc6e6568484e30ab108225f59a8349"
+    },
+    "assets/nova_closeup.png": {
+      "hash": "5c1127c58a2150cc2ffe9e0e7d4c92953f6ed88ceed751f46a76879fe478cf68",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\5c\\5c1127c58a2150cc2ffe9e0e7d4c92953f6ed88ceed751f46a76879fe478cf68"
+    },
+    "nova_hibrido_test.html": {
+      "hash": "4c631d381561a7a4b2b7f685dbbfd51b1e9119f9f889d0988ce37d5d2dba7b1c",
+      "content": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\4c\\4c631d381561a7a4b2b7f685dbbfd51b1e9119f9f889d0988ce37d5d2dba7b1c"
+    }
+  },
+  "revisions": {
+    "16a8e8fd-3983-4bbf-9a3a-bda0955d0f01": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798827100733,
+      "endedAt": 1798827100846,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\bb\\bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\27\\27f5be602937e14ecbe2446ed2ed74ed7e208accbe36762199dd9d9a676ad533"
+        },
+        "referencias/escenas/refencia.mp4": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\35\\35eae2f8416f0a4d0fe480f4bfefbf6d310f671e12022a6ca4dd9e6cc2d1351e"
+        },
+        "referencias/Personajes/ficha_personaje_byte.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\9d\\9dd9c7ebdbb4c6aceb34292bc427c20e89cc09df6bdc53279f509dae2e22f699"
+        },
+        "referencias/Personajes/ficha_personaje_lia.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\66\\66a4318fdf7fbf10d0556ef9e6a428859f5e40d0b65f975ab05182ae40562720"
+        },
+        "referencias/Personajes/ficha_personaje_milo.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\37\\3713d91953785cf4320d800c6709f0a274857b842b66fa92e4e8cd1683729cb5"
+        },
+        "referencias/Personajes/ficha_personaje_morse.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\96\\967f65aa74aabd02437944be43eb364894c81d301b546290f031eed1fc559372"
+        },
+        "referencias/Personajes/ficha_personaje_nova.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\85\\850bb705df1428f7149acc8f06026ede637a8aeb4dc9c08b99d93bbaee94a0d2"
+        },
+        "referencias/Personajes/ficha_personaje_teo.md": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\ed\\ed8d402165dd91357d361b0c450b189991d4b5fd9e73fe45f2120cb483d1dcb6"
+        },
+        "referencias/Personajes/personaje byte.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e4\\e4588d9f4013fb609da7e7f569d170847ef9ed4e589772a055f4baa1ab4f9ee3"
+        },
+        "referencias/Personajes/personaje lia.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\f1\\f17287401055a6592a1f8f29bf9422f2866ec1447f809dc7f930da83b40f540a"
+        },
+        "referencias/Personajes/personaje morse.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\15\\159768b836e3228749f2a752446d3743e65d49d9c790eff9ff0913c756e8de3d"
+        },
+        "referencias/Personajes/personaje nilo.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\5c\\5c278c4f51d52e55f7233f629f6e65501ce46ae0f35e4da6f3f574a3b4dd987f"
+        },
+        "referencias/Personajes/personaje nova.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\0e\\0ea686366a19984e40f8cd58a47e410673e09816c6325201063b27a9491f8850"
+        },
+        "referencias/Personajes/personaje teo.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\99\\99f04e13e337c2afa32419340a584ef3d02d6ba41cadccc176fc8cf415b1a203"
+        }
+      }
+    },
+    "59886d32-05cc-439d-964c-687db4085884": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798827119782,
+      "endedAt": 1798827119783,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\27\\27f5be602937e14ecbe2446ed2ed74ed7e208accbe36762199dd9d9a676ad533",
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e0\\e0ebe6aef9e62a65c9c8a10b7f41962a2a0c27600334175fe003be71e0a4872d"
+        }
+      }
+    },
+    "8457af01-1acd-4cb3-ad35-7fb100e63782": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798827376544,
+      "endedAt": 1798827376566,
+      "files": {
+        "compositions/shot1-cell.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\f6\\f617e89fb2a4dcb80f9f39b2d3b58166c341374a9500c4daab6bb4bc6e20ae04"
+        },
+        "compositions/shot2-gate.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\99\\99d6209d9f0ca39faddd64a36984ec7aa3b7e91eec6cf6499095ad816fb51b0a"
+        },
+        "compositions/shot3-jump.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\28\\28363b53543eba52c87a74ffa576ce31848fb68a1e419aba96f4b1b52d23a140"
+        },
+        "compositions/shot4-duck.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\09\\09702c413cf2ac9ecf6f6d0c01b21a8a267ba3fbe20bfed29dfb0174ff5ccd63"
+        },
+        "compositions/shot5-chariot.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\59\\59b18c0dff99580fcb77692c9231b0221174261c756c0e59241ca159eb212ac6"
+        },
+        "compositions/shot6-impact.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\6c\\6ca21434905c422a64a11c03ea485a4445fa8bf1fda0c637afb9fa0727585bb4"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e0\\e0ebe6aef9e62a65c9c8a10b7f41962a2a0c27600334175fe003be71e0a4872d",
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\a3\\a37f5652305a5d8bed5bb713c528cd1692c454dd7bb15f7f91ce8055ac3b9ec6"
+        }
+      }
+    },
+    "78895fb1-2af1-494b-9230-5ee60cdaf3d6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798827408441,
+      "endedAt": 1798827408444,
+      "files": {
+        "compositions/shot6-impact.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\6c\\6ca21434905c422a64a11c03ea485a4445fa8bf1fda0c637afb9fa0727585bb4",
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\1d\\1d6cfd7a4c89b33a18a179e06453a445be79311eb4ede5cd839c633d5854b97a"
+        },
+        "index.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\a3\\a37f5652305a5d8bed5bb713c528cd1692c454dd7bb15f7f91ce8055ac3b9ec6",
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\e0\\e0ca2c8b1a98bfd13169db9303f6c27dfb52ec440636cf305926904965c17965"
+        }
+      }
+    },
+    "a8780fac-db7f-4f03-bbec-4700ae28fd99": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798828100345,
+      "endedAt": 1798828100353,
+      "files": {
+        "assets/bg_celda.jpg": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\2a\\2ac3be91c2773212cad05f412a2fa308a7cc6e6568484e30ab108225f59a8349"
+        },
+        "assets/nova_closeup.png": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\5c\\5c1127c58a2150cc2ffe9e0e7d4c92953f6ed88ceed751f46a76879fe478cf68"
+        },
+        "compositions/nova_hibrido_test.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\4e\\4e55e4a84b76d25c141211b35288912f6738e7a6f33fb981c62ddd30a8a4d757"
+        }
+      }
+    },
+    "d5f204f6-05c9-4f41-af8a-30b34dc0638a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798828119484,
+      "endedAt": 1798828119486,
+      "files": {
+        "compositions/nova_hibrido_test.html": {
+          "before": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\4e\\4e55e4a84b76d25c141211b35288912f6738e7a6f33fb981c62ddd30a8a4d757",
+          "after": null
+        },
+        "nova_hibrido_test.html": {
+          "before": null,
+          "after": "C:\\Users\\Carlos Pantoja\\.cache\\hyperframes\\history\\a5b67971-54c4-4b2a-a699-bef3e97b91d4\\blobs\\4c\\4c631d381561a7a4b2b7f685dbbfd51b1e9119f9f889d0988ce37d5d2dba7b1c"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {
+      "8457af01-1acd-4cb3-ad35-7fb100e63782": [
+        {
+          "id": "18c919f3-4e46-467f-b317-94bf2d7437ff",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "faces": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1798827378193,
+          "contentHash": "ed5e35e92d1b1b735289c13aa9f1be55c427425c30ae2c5035a1ac17d1f8df9b",
+          "revision": "8457af01-1acd-4cb3-ad35-7fb100e63782",
+          "inputFingerprint": "3fbb65798141dfcaaf521b76916fba174b74603e042c6101eced440815fc8ad0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "d9138988-10e7-4ed4-8707-421bc93bae2b"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "a8780fac-db7f-4f03-bbec-4700ae28fd99",
+      "id": "71a0d136-7361-40f2-88e3-e2451bb4613c-0"
+    },
+    "revisions": {
+      "16a8e8fd-3983-4bbf-9a3a-bda0955d0f01": [],
+      "59886d32-05cc-439d-964c-687db4085884": [
+        {
+          "scope": "full",
+          "id": "cb8a6510-bdc0-4263-9881-1e7a42980f67-0",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\snapshot\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827121582,
+          "contentHash": "e415a88b7064c129af3c59a586ee31e45a77d6bdb822c4d29fbace7a47412b49",
+          "revision": "59886d32-05cc-439d-964c-687db4085884",
+          "inputFingerprint": "7552c48b127a0a1c4b89e18be77d4adc1b6fe984be37fcc86d81dae3ee702472",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "78895fb1-2af1-494b-9230-5ee60cdaf3d6": [
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-0",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-00-at-0.2s.png",
+          "time": 0.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431297,
+          "contentHash": "18be3e9db74f7e1aaeb442e0165656de9b262ef63abab090c9891dc919a16522",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-1",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431297,
+          "contentHash": "2c76a3a911086c38f7240577534a2b9f4a30046b3e77fb643a907e556951c766",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-2",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-02-at-1.9s.png",
+          "time": 1.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431297,
+          "contentHash": "e7c77ac29f33f5e98a2f5254900e3058f6eeb5fc17c3f3a6c5bcd64103cf9745",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-3",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-03-at-2.7s.png",
+          "time": 2.7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431298,
+          "contentHash": "044a574eb0bddfa77090c62b5e55f8edf77d8fbf1c737ed278cd22ccc50d5425",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-4",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-04-at-3.6s.png",
+          "time": 3.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431298,
+          "contentHash": "b0a95dab6a579db230a3e92811dedede1b6ffc7207d48497a47ceadb07dbda46",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-5",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-05-at-4.2s.png",
+          "time": 4.2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431298,
+          "contentHash": "7405193ca6e744b0ce9f891ca1ed377da3d328d8e46090f028020f5f7d30e66e",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "4f2932b7-85c5-47f9-9a5d-d761636e60bd-6",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\shots_review\\frame-06-at-4.6s.png",
+          "time": 4.6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798827431298,
+          "contentHash": "fa8a86481bf673fcfee728c61c74189f13aa8d66c0d595af47055f628b7bacb7",
+          "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6",
+          "inputFingerprint": "85acca9f62f1e054917b15bd56e67543425bb3ca2763052ac6fde8fa0fcf9387",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "a8780fac-db7f-4f03-bbec-4700ae28fd99": [
+        {
+          "scope": "full",
+          "id": "71a0d136-7361-40f2-88e3-e2451bb4613c-0",
+          "image": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\brain\\cb02c1f4-275a-4d2b-bf21-c1da6ae13216\\scratch\\hybrid_snap\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "snapshot compositions/nova_hibrido_test.html: left out ../assets/bg_celda.jpg, ../assets/nova_closeup.png. Only the files the page names in its own folder are served; pass the project folder to keep the rest.",
+              "2 image(s) failed to load at 0s, so the frame may be missing them: http://127.0.0.1:49784/assets/bg_celda.jpg, http://127.0.0.1:49784/assets/nova_closeup.png"
+            ],
+            "partial": true
+          },
+          "createdAt": 1798828102319,
+          "contentHash": "a2ace262b17c33f80b583568f02f98148cf630c7fc3715ccb18cf66ef220bc71",
+          "revision": "a8780fac-db7f-4f03-bbec-4700ae28fd99",
+          "inputFingerprint": "6a98f1759895703ed81329df3818655a6c7816a92db409064f0318ebb07655bc",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d9138988-10e7-4ed4-8707-421bc93bae2b",
+      "completedAt": 1798827420736,
+      "output": "C:\\Users\\Carlos Pantoja\\.gemini\\antigravity\\scratch\\canales automatizados\\what if\\pruebas arte\\renders\\nova_05_10_draft.mp4",
+      "status": "completed",
+      "revision": "78895fb1-2af1-494b-9230-5ee60cdaf3d6"
+    },
+    "retainedRevisions": [
+      "78895fb1-2af1-494b-9230-5ee60cdaf3d6"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}
