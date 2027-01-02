@@ -11,7 +11,7 @@ Publicar 10 videos largos al 31 de marzo de 2027 y decidir con datos si continú
 Calendario: piloto y colchón del 1 al 17 de enero; publicar cada lunes desde el 18. Corte el 1 de marzo: sigo igual si la retención promedio es de 35% o más y algún video triplica la mediana; si no, cambio el ángulo.
 
 ## Dónde nos quedamos
-Estado vigente (2 ene 2027): cuerpo 3/4 v5 y guía PNG completa de variantes aprobados visualmente. Se pausa el diseño de nuevas vistas y variantes. Carlos subirá los recursos a las carpetas reservadas; adaptar después el SVG de entrega 2 a las facciones de la hoja aprobada y probar una animación de 6 segundos con movimiento secundario de corbata, midiendo tiempo y cuota. El rig de las últimas expresiones todavía no está terminado. Ver [guía de creación](guia_creacion_personajes/README.md). Las secciones históricas de abajo conservan los estados anteriores y no sustituyen este estado.
+Estado vigente (2 ene 2027): el protagonista azul conserva su cuerpo 3/4 v5 y hoja PNG de variantes aprobados; está pendiente adaptar el SVG de entrega 2 y validar el piloto de 6 segundos. Se retomó el diseño visual para cinco secundarios (Sr. Rex, Papá, Mamá, Conserje y Dueño del almacén): cuerpos aprobados y hojas de variantes desarrolladas; vectorización y rigs pendientes. Se aplica una dirección de secundarios económicos y simples (ver [guía visual general](GUIA_VISUAL_PERSONAJES.md)). Carlos prepara y sube las fichas individuales y los recursos; ChatGPT solo registra reglas generales y estado de desarrollo. Ver [guía de creación](guia_creacion_personajes/README.md). Las secciones históricas de abajo conservan los estados anteriores y no sustituyen este estado.
 
 ## Decisiones vigentes
 - Primer guion: "¿Qué pasaría si ganas 10 millones de dólares en efectivo y tienes 48 horas?" (versión 3, unos 11.5 minutos).
@@ -100,3 +100,21 @@ Nota de estado del repositorio: el proyecto se encuentra actualmente en `carlosp
 - Se creó [guía de creación de personajes](guia_creacion_personajes/README.md) con los datos técnicos del rig, convenciones, paleta, variantes y protocolo de animación; carpetas reservadas para referencias visuales, SVG y pruebas. No se subieron recursos gráficos ni multimedia y se mantuvo intacto el material histórico.
 - Nueva regla autorizada por Carlos: ChatGPT es el único asistente que escribe en GitHub, solo texto y con aprobación explícita previa. Carlos sube imágenes, SVG, videos, fuentes y demás archivos de recursos; no enviar ZIP. Ver [PROTOCOLO.md](PROTOCOLO.md).
 - Siguiente paso cuando Carlos lo indique: cargar los recursos manualmente, ajustar las variantes vectoriales según la última guía, realizar prueba de animación de 6 s y medir tiempo/cuota; no avanzar a vistas restantes antes de validación.
+
+
+## Registro de sesión: 2 ene 2027 — Diseño de secundarios
+
+- Se aprobó reducir la complejidad de los secundarios respecto al protagonista: expresiones moderadas con ojos de punto, manos y zapatos flotantes, cabeza completa sin mordida, cuello sin piel visible (interior oscuro), y variantes en función del peso narrativo. Se permiten diferentes complexiones y tonos de piel.
+- Se aprobó una excepción anatómica para el dueño del almacén: cabeza apoyada directamente sobre la ropa, sin cuello visible. Los demás secundarios conservan la separación cabeza-torso.
+- Estado de desarrollo visual (no equivale a un rig terminado ni a recursos ya publicados):
+
+| Personaje | Diseño corporal | Variantes visuales | SVG por capas / rig |
+|---|---|---|---|
+| Sr. Rex | Aprobado | Desarrolladas | Pendiente |
+| Papá | Aprobado | Desarrolladas | Pendiente |
+| Mamá | Aprobado | Desarrolladas | Pendiente |
+| Conserje | Aprobado | Desarrolladas | Pendiente |
+| Dueño del almacén | Aprobado | Desarrolladas | Pendiente |
+
+- Se actualizó únicamente la [guía visual general](GUIA_VISUAL_PERSONAJES.md) y esta bitácora; Carlos conserva la creación y carga de fichas individuales e imágenes, SVG y demás recursos. No se alteró la ficha del protagonista ni el material histórico.
+- Siguiente paso: continuar diseñando secundarios cuando Carlos lo indique y, posteriormente, preparar vectores y rigs según las referencias visuales aprobadas.
