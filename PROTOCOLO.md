@@ -4,7 +4,7 @@
 
 Este repositorio es la fuente central de conocimiento del proyecto **Primer-canal-auto**. Su objetivo es que el trabajo realizado en distintos chats pueda continuar sin perder decisiones, contexto ni avances.
 
-Repositorio: https://github.com/carlospantojaproyects/Primer-canal-auto
+Repositorio: https://github.com/carlospantojaproyects/auto
 
 ## Reglas para todos los chats y agentes
 
@@ -16,7 +16,7 @@ Repositorio: https://github.com/carlospantojaproyects/Primer-canal-auto
    - **Pendiente:** pregunta o decisión que falta resolver.
    - **Descartado:** opción que se decidió no utilizar, conservando el motivo cuando sea útil.
 4. **Registrar lo que aporta valor.** No guardar cada mensaje ni ideas pasajeras. Registrar decisiones, aprendizajes verificables, resultados de pruebas, cambios de proceso y pendientes que afecten el proyecto.
-5. **No modificar sin autorización.** Los chats deben preparar instrucciones de actualización. El usuario decide cuándo entregarlas al agente y cuándo aceptar y subir los cambios. No realizar cambios directos en GitHub sin autorización explícita.
+5. **No publicar sin autorización.** ChatGPT es el único asistente autorizado a preparar y ejecutar actualizaciones del repositorio. Antes de toda escritura remota, presenta al usuario los archivos y cambios propuestos y espera autorización explícita. Las demás IA pueden analizar y proponer, pero no escribir en el repositorio. No realizar commits, pushes ni otras escrituras remotas sin autorización previa.
 6. **Evitar duplicados.** Mantener cada conocimiento en el archivo más adecuado y usar la bitácora para resumir el avance y enlazar los documentos especializados cuando corresponda.
 7. **Conservar el historial.** No borrar entradas anteriores de la bitácora ni reemplazar decisiones históricas como si nunca hubieran existido. Si una decisión cambia, registrar la nueva decisión y, cuando sea relevante, indicar cuál sustituye.
 8. **No inventar información.** No completar fechas, métricas, resultados, aprobaciones o datos que no estén confirmados. Marcar las incertidumbres.
@@ -48,42 +48,23 @@ Modificar estos archivos únicamente cuando el cambio sea parte del trabajo téc
 
 ## Cierre obligatorio de cada sesión
 
-Cuando el usuario solicite **«Prepara la actualización para GitHub de esta sesión»**, o una instrucción equivalente:
+Cuando el usuario solicite actualizar GitHub o cerrar una sesión:
 
-1. Revisar la conversación completa y separar hechos, decisiones aprobadas, pruebas, propuestas y pendientes.
-2. Comparar los hallazgos con el conocimiento vigente del repositorio, si está disponible.
-3. Determinar qué archivos deben actualizarse o crearse y explicar por qué.
-4. Entregar un bloque titulado **ACTUALIZACIÓN PARA GITHUB** con:
-   - Resumen de la información nueva.
-   - Decisiones aprobadas.
-   - Pruebas y resultados.
-   - Propuestas pendientes o descartadas.
-   - Lista exacta de archivos que deben modificarse o crearse.
-   - Instrucciones completas para el agente de VS Code.
-   - Verificaciones que el agente debe realizar antes de dar por terminado el cambio.
-5. Si no hay nada que merezca incorporarse, decirlo expresamente.
-
-## Instrucción para el agente de VS Code
-
-Cuando el usuario entregue una actualización:
-
-- Leer este protocolo y los documentos relacionados antes de editar.
-- Inspeccionar el estado actual de la rama y los archivos; no asumir que las instrucciones siguen vigentes si el repositorio cambió.
-- Modificar únicamente los archivos necesarios para la actualización solicitada.
-- Mantener el estilo, estructura y convenciones existentes.
-- No convertir propuestas o hipótesis en decisiones aprobadas.
-- No borrar historial ni sobrescribir contenido ajeno a la tarea.
-- Revisar enlaces, consistencia y posibles contradicciones.
-- Mostrar al usuario un resumen de archivos modificados y cambios realizados.
-- No hacer commit ni push salvo que el usuario lo solicite expresamente.
+1. Revisar la conversación y distinguir hechos, decisiones, pruebas, propuestas y pendientes.
+2. Leer el estado vigente del repositorio y sus documentos antes de proponer modificaciones. Verificar rama, archivos y versiones.
+3. Preparar los cambios en los archivos correspondientes, preservando historial y evitando duplicados.
+4. Presentar al usuario la lista exacta de archivos, los cambios previstos y cualquier riesgo, incluida la visibilidad pública del repositorio si afecta a la publicación.
+5. Esperar autorización explícita para subir los cambios propuestos. No escribir remotamente antes de obtenerla.
+6. Con autorización, verificar que la rama no haya cambiado, ejecutar únicamente los cambios autorizados y comprobar el resultado.
+7. Informar al usuario de los archivos actualizados, commit o referencia verificable y pendientes. Si el repositorio cambió de manera incompatible, detenerse y presentar el nuevo plan para aprobación.
 
 ## Flujo de trabajo acordado
 
-1. Los chats consultan el repositorio y trabajan respetando este protocolo.
-2. Al cerrar una sesión, el chat prepara las instrucciones de actualización.
-3. El usuario revisa y entrega esas instrucciones al agente de VS Code.
-4. El agente modifica los archivos localmente y reporta los cambios.
-5. El usuario revisa los cambios y decide si hace commit y push.
-6. Los chats consultan la versión actualizada del repositorio en futuras sesiones.
+1. Los chats y otras IA consultan el repositorio y pueden aportar ideas.
+2. ChatGPT prepara las actualizaciones y solicita autorización explícita al usuario.
+3. El usuario revisa y decide si autoriza la publicación.
+4. ChatGPT actualiza directamente GitHub solo tras la aprobación y verifica los cambios.
+5. El usuario puede sincronizar su copia local con `git pull` si lo necesita.
+6. Los chats consultan la última versión del repositorio en futuras sesiones.
 
-**Principio central:** GitHub conserva el conocimiento compartido; los chats desarrollan el trabajo; el usuario conserva el control de las decisiones y de las actualizaciones.
+**Principio central:** GitHub conserva el conocimiento compartido; ChatGPT se encarga de las actualizaciones; el usuario conserva el control sobre qué se publica.

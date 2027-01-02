@@ -1,6 +1,6 @@
 # Bitácora: canal de YouTube "¿Qué pasaría si...?"
 
-Última actualización: 1 de enero de 2027
+Última actualización: 2 de enero de 2027
 
 ## Instrucciones para cualquier IA
 Lee todo antes de proponer algo. No cambies una decisión vigente sin decirlo y sin mi aprobación. Responde en español mexicano, directo y sin adulación; si me equivoco, corrígeme. Al terminar una sesión, actualiza "Dónde nos quedamos" y agrega al registro lo probado, lo decidido y lo que falló. No borres entradas anteriores.
@@ -11,12 +11,12 @@ Publicar 10 videos largos al 31 de marzo de 2027 y decidir con datos si continú
 Calendario: piloto y colchón del 1 al 17 de enero; publicar cada lunes desde el 18. Corte el 1 de marzo: sigo igual si la retención promedio es de 35% o más y algún video triplica la mediana; si no, cambio el ángulo.
 
 ## Dónde nos quedamos
-Siguiente paso: probar 6 segundos con una sola imagen (cámara, paralaje, partículas y movimiento sutil del personaje separado en piezas) y medir cuánto tiempo y cuota cuesta.
+Siguiente paso: preparar la referencia limpia del personaje azul aprobado, desarrollar un rig nuevo y realizar una prueba de 6 segundos con movimiento secundario de la corbata; medir tiempo y cuota. El rig anterior no está aprobado.
 
 ## Decisiones vigentes
 - Primer guion: "¿Qué pasaría si ganas 10 millones de dólares en efectivo y tienes 48 horas?" (versión 3, unos 11.5 minutos).
-- Arte y personajes: dirección en revisión. El material anterior de `pruebas arte` es experimental/histórico y no debe tratarse como diseño aprobado; el usuario prevé reestructurarlo.
-- Los nombres y reglas visuales de los personajes de la etapa anterior no se consideran decisiones vigentes hasta nueva confirmación del usuario.
+- Arte y personajes: nueva dirección visual aprobada el 2 ene 2027. Ver [guía visual general](GUIA_VISUAL_PERSONAJES.md) y [personaje base](PERSONAJE_BASE.md). El material anterior de `pruebas arte` sigue siendo experimental/histórico; no mover ni borrar.
+- Los nombres y reglas visuales de la etapa anterior quedan superados como dirección vigente. El nombre del nuevo personaje está pendiente.
 - Herramientas de producción: Antigravity/HyperFrames fueron probados anteriormente; la configuración local Cline + Ollama se abandonó el 1 ene 2027.
 
 ## En evaluación (no decidido)
@@ -78,3 +78,14 @@ Siguiente paso: revisar las fichas de los seis personajes en `pruebas arte/refer
 
 Después, revisar qué archivos de estado, miniaturas y configuraciones son necesarios para reproducir el proyecto en otra computadora. Mantener intacta la estructura hasta acordar cualquier cambio.
 
+
+## Registro de sesión: 2 ene 2027 — Nueva identidad visual y flujo GitHub
+
+- Se iteró el personaje base: cabeza flotante, manos esféricas, vestimenta simplificada, expresiones extremas y neutro coqueto. Se diferenció enojo (grito) de determinación (concentración con boca cerrada).
+- Se descartaron el saco, el cinturón, el halo y los logotipos de tenis. Se eligió la corbata como elemento dinámico principal.
+- A partir de una sugerencia de Claude se probó la mordida con luz ámbar. El usuario aprobó el diseño con luz contenida, sin lava ni material saliente. Se aprobó la camisa oscura, los pantalones gris claro y la corbata ámbar. El rig anterior no queda aprobado.
+- Se definió una guía general de diseño aplicable a todos los personajes, separada de la ficha del personaje azul. La mordida no es requisito general.
+- **Pendientes:** nombre, historia, referencia visual limpia, nuevo rig y prueba de animación 2.5D; medir tiempo y cuota. Las reacciones de la luz son propuestas a explorar.
+- Nuevo flujo autorizado por el usuario: ChatGPT prepara y realiza las actualizaciones de GitHub; cualquier publicación requiere su autorización explícita previa. El resto de las IA pueden aportar propuestas, pero no actualizar el repositorio. Ver [PROTOCOLO.md](PROTOCOLO.md).
+
+Nota de estado del repositorio: el proyecto se encuentra actualmente en `carlospantojaproyects/auto`, rama `main`. La conexión de GitHub lo reporta público; no incorporar material sensible ni publicar recursos visuales adicionales sin aprobación expresa.
