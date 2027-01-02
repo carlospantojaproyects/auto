@@ -16,7 +16,7 @@ Repositorio: https://github.com/carlospantojaproyects/auto
    - **Pendiente:** pregunta o decisión que falta resolver.
    - **Descartado:** opción que se decidió no utilizar, conservando el motivo cuando sea útil.
 4. **Registrar lo que aporta valor.** No guardar cada mensaje ni ideas pasajeras. Registrar decisiones, aprendizajes verificables, resultados de pruebas, cambios de proceso y pendientes que afecten el proyecto.
-5. **No publicar sin autorización.** ChatGPT es el único asistente autorizado a preparar y ejecutar actualizaciones del repositorio. Antes de toda escritura remota, presenta al usuario los archivos y cambios propuestos y espera autorización explícita. Las demás IA pueden analizar y proponer, pero no escribir en el repositorio. No realizar commits, pushes ni otras escrituras remotas sin autorización previa.
+5. **No publicar sin autorización.** ChatGPT es el único asistente autorizado a preparar y ejecutar actualizaciones del repositorio. Antes de toda escritura remota, presenta al usuario los archivos y cambios propuestos y espera autorización explícita. Las demás IA pueden analizar y proponer, pero no escribir en el repositorio. ChatGPT solo publica texto (Markdown y datos textuales autorizados); Carlos carga personalmente los archivos de producción y referencia: imágenes, SVG, fuentes editables, videos, documentos adjuntos y demás recursos. Aunque SVG tenga sintaxis XML de texto, cuenta como activo que sube Carlos. ChatGPT puede crear carpetas reservadas mediante README textual. No realizar entregas ZIP. No realizar commits, pushes ni otras escrituras remotas sin autorización previa.
 6. **Evitar duplicados.** Mantener cada conocimiento en el archivo más adecuado y usar la bitácora para resumir el avance y enlazar los documentos especializados cuando corresponda.
 7. **Conservar el historial.** No borrar entradas anteriores de la bitácora ni reemplazar decisiones históricas como si nunca hubieran existido. Si una decisión cambia, registrar la nueva decisión y, cuando sea relevante, indicar cuál sustituye.
 8. **No inventar información.** No completar fechas, métricas, resultados, aprobaciones o datos que no estén confirmados. Marcar las incertidumbres.
@@ -44,7 +44,7 @@ Antes de crear un archivo nuevo, revisar si ya existe uno adecuado. Respetar la 
 
 ### Archivos de configuración y producción
 
-Modificar estos archivos únicamente cuando el cambio sea parte del trabajo técnico y esté justificado. No usar la bitácora como sustituto de documentación técnica.
+Modificar estos archivos únicamente cuando el cambio sea parte del trabajo técnico, sea texto autorizado y esté justificado. Los activos gráficos y multimedia quedan a cargo de Carlos. No usar la bitácora como sustituto de documentación técnica.
 
 ## Cierre obligatorio de cada sesión
 
@@ -64,7 +64,7 @@ Cuando el usuario solicite actualizar GitHub o cerrar una sesión:
 2. ChatGPT prepara las actualizaciones y solicita autorización explícita al usuario.
 3. El usuario revisa y decide si autoriza la publicación.
 4. ChatGPT actualiza directamente GitHub solo tras la aprobación y verifica los cambios.
-5. El usuario puede sincronizar su copia local con `git pull` si lo necesita.
+5. El usuario puede sincronizar su copia local con `git pull` si lo necesita y subir manualmente los recursos a las carpetas reservadas. Los asistentes consultan el inventario y no dan por subido un archivo hasta verificarlo.
 6. Los chats consultan la última versión del repositorio en futuras sesiones.
 
 **Principio central:** GitHub conserva el conocimiento compartido; ChatGPT se encarga de las actualizaciones; el usuario conserva el control sobre qué se publica.

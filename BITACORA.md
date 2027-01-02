@@ -11,7 +11,7 @@ Publicar 10 videos largos al 31 de marzo de 2027 y decidir con datos si continú
 Calendario: piloto y colchón del 1 al 17 de enero; publicar cada lunes desde el 18. Corte el 1 de marzo: sigo igual si la retención promedio es de 35% o más y algún video triplica la mediana; si no, cambio el ángulo.
 
 ## Dónde nos quedamos
-Siguiente paso: preparar la referencia limpia del personaje azul aprobado, desarrollar un rig nuevo y realizar una prueba de 6 segundos con movimiento secundario de la corbata; medir tiempo y cuota. El rig anterior no está aprobado.
+Estado vigente (2 ene 2027): cuerpo 3/4 v5 y guía PNG completa de variantes aprobados visualmente. Se pausa el diseño de nuevas vistas y variantes. Carlos subirá los recursos a las carpetas reservadas; adaptar después el SVG de entrega 2 a las facciones de la hoja aprobada y probar una animación de 6 segundos con movimiento secundario de corbata, midiendo tiempo y cuota. El rig de las últimas expresiones todavía no está terminado. Ver [guía de creación](guia_creacion_personajes/README.md). Las secciones históricas de abajo conservan los estados anteriores y no sustituyen este estado.
 
 ## Decisiones vigentes
 - Primer guion: "¿Qué pasaría si ganas 10 millones de dólares en efectivo y tienes 48 horas?" (versión 3, unos 11.5 minutos).
@@ -55,7 +55,7 @@ Siguiente paso: preparar la referencia limpia del personaje azul aprobado, desar
 - `.hyperframes/video-state.json` contiene rutas locales de Windows asociadas al entorno de trabajo. No se modificó; evaluar si ese estado debe permanecer versionado o documentarse de forma portable.
 - La carpeta `.thumbnails` y otros archivos auxiliares también requieren revisión para distinguir recursos útiles de archivos regenerables. No se eliminó nada.
 
-## Dónde nos quedamos — actualización
+## Dónde nos quedamos — actualización histórica (1 ene 2027)
 
 El repositorio está respaldado en GitHub y sincronizado con la computadora local del usuario. Se creó `PROTOCOLO.md` para establecer cómo colaboran los chats, el usuario y los agentes.
 
@@ -89,3 +89,14 @@ Después, revisar qué archivos de estado, miniaturas y configuraciones son nece
 - Nuevo flujo autorizado por el usuario: ChatGPT prepara y realiza las actualizaciones de GitHub; cualquier publicación requiere su autorización explícita previa. El resto de las IA pueden aportar propuestas, pero no actualizar el repositorio. Ver [PROTOCOLO.md](PROTOCOLO.md).
 
 Nota de estado del repositorio: el proyecto se encuentra actualmente en `carlospantojaproyects/auto`, rama `main`. La conexión de GitHub lo reporta público; no incorporar material sensible ni publicar recursos visuales adicionales sin aprobación expresa.
+
+
+## Registro de sesión: 2 ene 2027 — Rig 3/4, variantes y cierre visual
+
+- Claude pidió piezas vectoriales separadas con nombres claros, geometría completa, controles encadenados y pivotes. Se probó cabeza + brazo derecho; se corrigió la doble línea de la mordida y las uniones de codo y muñeca. Se conservó la estructura de prueba_34_v3.svg.
+- Entrega 1: cuerpo 3/4 v5 con cabeza flotante, torso delgado, acabado de contorno/sombras/brillo vectorial, detalle de puño doblado, cadera, piernas y tenis articulados; corbata de tres segmentos y sombra de piso separada. El usuario validó el cuerpo. Se generaron pruebas de articulación y corbata, sin declarar aún una escena de producción validada.
+- Entrega 2: SVG inicial con estados de ojos, pupilas, párpados, nueve bocas, manos, estados de luz y poses. Después se pasó a trabajar exclusivamente variantes visuales PNG; se exageraron las expresiones en lenguaje anime para diferenciarlas. Se añadió despistado gracioso, distinto de sarcasmo. Carlos validó la guía completa guia_variantes_personaje.png: 13 expresiones + 2 estados de párpados, siete manos por lado, tres estados de luz, pensando y brazos cruzados.
+- La lámina visual final aún no está completamente trasladada a los grupos vectoriales; no equiparar aprobación de PNG con la de la adaptación SVG de las nuevas caras. Se aplazan otras vistas hasta indicación expresa. Nombre e historia siguen pendientes; no hay aro flotante.
+- Se creó [guía de creación de personajes](guia_creacion_personajes/README.md) con los datos técnicos del rig, convenciones, paleta, variantes y protocolo de animación; carpetas reservadas para referencias visuales, SVG y pruebas. No se subieron recursos gráficos ni multimedia y se mantuvo intacto el material histórico.
+- Nueva regla autorizada por Carlos: ChatGPT es el único asistente que escribe en GitHub, solo texto y con aprobación explícita previa. Carlos sube imágenes, SVG, videos, fuentes y demás archivos de recursos; no enviar ZIP. Ver [PROTOCOLO.md](PROTOCOLO.md).
+- Siguiente paso cuando Carlos lo indique: cargar los recursos manualmente, ajustar las variantes vectoriales según la última guía, realizar prueba de animación de 6 s y medir tiempo/cuota; no avanzar a vistas restantes antes de validación.
