@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="600" height="780" viewBox="0 0 600 780" fill="#090F28" stroke="#090F28" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <title>Prueba 3/4 · cabeza y brazo derecho anatómico</title>
+  <desc>Girar control_hombro_der, control_codo_der y control_muneca_der en sus coordenadas data-pivot-x/y. El contorno es una instancia SVG vinculada a la cadena del brazo. Conservar la referencia use. Mostrar pivotes para ver centros en reposo. Una mano y una boca visibles a la vez.</desc>
+  <g id="control_cabeza" inkscape:label="control_cabeza" inkscape:groupmode="layer" data-pivot-x="300" data-pivot-y="382">
+    <g id="cabeza_mordida" inkscape:label="cabeza_mordida" inkscape:groupmode="layer">
+      <path d="M386 64 A160 160 0 1 0 445 132 C406 135 378 101 386 64Z" fill="#C5E5F5" stroke-width="7"/>
+    </g>
+    <g id="luz_ambar" inkscape:label="luz_ambar" inkscape:groupmode="layer">
+      <path d="M382.2 64.5 C375 102 402 138 444 135.6 C395 152 354 105 382.2 64.5Z" fill="#FFB000" stroke="none" stroke-width="0"/>
+    </g>
+    <g id="ojo_der" inkscape:label="ojo_der" inkscape:groupmode="layer">
+      <ellipse cx="284" cy="201" rx="23" ry="23" fill="#FFFFFF" stroke-width="4"/>
+    </g>
+    <g id="pupila_der" inkscape:label="pupila_der" inkscape:groupmode="layer">
+      <ellipse cx="287" cy="201" rx="10" ry="13" fill="#090F28" stroke-width="0"/>
+    </g>
+    <g id="parpado_der" inkscape:label="parpado_der" inkscape:groupmode="layer">
+      <path d="M257 189 v-32 h54 v32Z" fill="#C5E5F5" stroke-width="0"/>
+      <path d="M258 189 q26 -3 52 0" fill="#090F28" stroke-width="5"/>
+    </g>
+    <g id="ceja_der" inkscape:label="ceja_der" inkscape:groupmode="layer">
+      <path d="M261 163 q23 -9 46 0" fill="#090F28" stroke-width="7"/>
+    </g>
+    <g id="ojo_izq" inkscape:label="ojo_izq" inkscape:groupmode="layer">
+      <ellipse cx="397" cy="201" rx="19" ry="23" fill="#FFFFFF" stroke-width="4"/>
+    </g>
+    <g id="pupila_izq" inkscape:label="pupila_izq" inkscape:groupmode="layer">
+      <ellipse cx="400" cy="201" rx="10" ry="13" fill="#090F28" stroke-width="0"/>
+    </g>
+    <g id="parpado_izq" inkscape:label="parpado_izq" inkscape:groupmode="layer">
+      <path d="M374 189 v-32 h46 v32Z" fill="#C5E5F5" stroke-width="0"/>
+      <path d="M375 189 q22 -3 44 0" fill="#090F28" stroke-width="5"/>
+    </g>
+    <g id="ceja_izq" inkscape:label="ceja_izq" inkscape:groupmode="layer">
+      <path d="M378 163 q19 -9 38 0" fill="#090F28" stroke-width="7"/>
+    </g>
+    <g id="boca_cerrada_neutra" inkscape:label="boca_cerrada_neutra" inkscape:groupmode="layer">
+      <path d="M318 261 H363" fill="none" stroke-width="6"/>
+    </g>
+    <g id="boca_abierta_chica" inkscape:label="boca_abierta_chica" inkscape:groupmode="layer" style="display:none">
+      <path d="M323 257 Q341 254 359 257 C357 277 325 277 323 257Z" fill="#482438" stroke-width="6"/>
+    </g>
+    <g id="boca_abierta_grande" inkscape:label="boca_abierta_grande" inkscape:groupmode="layer" style="display:none">
+      <path d="M307 250 Q340 243 373 250 C370 307 310 307 307 250Z" fill="#482438" stroke-width="6"/>
+      <path d="M318 276 Q340 261 362 276 Q341 302 318 276Z" fill="#C75F6A" stroke-width="0"/>
+    </g>
+    <g id="boca_o" inkscape:label="boca_o" inkscape:groupmode="layer" style="display:none">
+      <path d="M341 242 a15 20 0 1 1 -0.01 0Z" fill="#482438" stroke-width="6"/>
+    </g>
+    <g id="boca_sonrisa" inkscape:label="boca_sonrisa" inkscape:groupmode="layer" style="display:none">
+      <path d="M313 254 Q340 282 367 252" fill="none" stroke-width="6"/>
+    </g>
+  </g>
+  <g id="contorno_brazo_der" inkscape:label="contorno_brazo_der" inkscape:groupmode="layer" stroke="#090F28" stroke-width="14">
+    <use xlink:href="#control_hombro_der"/>
+  </g>
+  <g id="brazo_der" inkscape:label="brazo_der" inkscape:groupmode="layer" stroke="none">
+  <g id="control_hombro_der" inkscape:label="control_hombro_der" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448">
+    <g id="brazo_der_superior" inkscape:label="brazo_der_superior" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448">
+      <path fill="#263747" d="M146.02 429.62 A44 44 0 0 1 225.98 466.38 L166.26 589.12 A41 41 0 0 1 91.74 554.88 Z"/>
+    </g>
+    <g id="control_codo_der" inkscape:label="control_codo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572">
+      <g id="antebrazo_der" inkscape:label="antebrazo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572">
+        <path fill="#263747" d="M103.79 604.34 A41 41 0 0 1 154.21 539.66 Q191 569 223 605 L264 637 L225 687 L183 655 Q142 636 103.79 604.34 Z"/>
+        <path d="M183 655 Q193 621 223 605" stroke="#090F28" stroke-width="5" fill="none"/>
+      </g>
+      <g id="control_muneca_der" inkscape:label="control_muneca_der" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671">
+        <g id="mano_der_relajada" inkscape:label="mano_der_relajada" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671">
+          <ellipse cx="256" cy="671" rx="49" ry="49" fill="#C5E5F5" stroke="#090F28" stroke-width="7"/>
+        </g>
+        <g id="mano_der_senalando" inkscape:label="mano_der_senalando" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671">
+          <path d="M224 647 Q236 622 266 622 L349 622 C376 622 376 654 349 654 L306 654 C317 676 299 712 267 714 C210 717 202 671 224 647Z" fill="#C5E5F5" stroke="#090F28" stroke-width="7"/>
+          <path d="M262 648 C281 638 299 646 300 659 Q295 674 272 672" fill="none" stroke="#090F28" stroke-width="5"/>
+        </g>
+        <g id="mano_der_abierta" inkscape:label="mano_der_abierta" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671">
+          <path d="M214 663 Q216 647 227 625 L234 600 C240 581 261 587 259 607 L257 629 L290 591 C305 575 322 592 310 607 L288 636 L325 616 C346 604 356 626 339 639 L304 660 L335 657 C356 656 357 679 339 684 L301 694 C282 718 241 716 220 692 Q210 680 214 663Z" fill="#C5E5F5" stroke="#090F28" stroke-width="7"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  </g>
+  <g id="pivotes" inkscape:label="pivotes" inkscape:groupmode="layer" style="display:none">
+    <g id="pivote_cuello_virtual" inkscape:label="pivote_cuello_virtual" inkscape:groupmode="layer" data-pivot-x="300" data-pivot-y="382">
+      <ellipse cx="300" cy="382" rx="10" ry="10" fill="#FFFFFF" stroke-width="2"/>
+      <path d="M286 382h28 M300 368v28" fill="none" stroke-width="3" stroke="#DE3357"/>
+    </g>
+    <g id="pivote_hombro_der" inkscape:label="pivote_hombro_der" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448">
+      <ellipse cx="186" cy="448" rx="10" ry="10" fill="#FFFFFF" stroke-width="2"/>
+      <path d="M172 448h28 M186 434v28" fill="none" stroke-width="3" stroke="#DE3357"/>
+    </g>
+    <g id="pivote_codo_der" inkscape:label="pivote_codo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572">
+      <ellipse cx="129" cy="572" rx="10" ry="10" fill="#FFFFFF" stroke-width="2"/>
+      <path d="M115 572h28 M129 558v28" fill="none" stroke-width="3" stroke="#DE3357"/>
+    </g>
+    <g id="pivote_muneca_der" inkscape:label="pivote_muneca_der" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671">
+      <ellipse cx="256" cy="671" rx="10" ry="10" fill="#FFFFFF" stroke-width="2"/>
+      <path d="M242 671h28 M256 657v28" fill="none" stroke-width="3" stroke="#DE3357"/>
+    </g>
+  </g>
+</svg>

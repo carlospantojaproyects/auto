@@ -1,0 +1,551 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1160" height="1540" viewBox="-280 -140 1160 1540" fill="#10182B" stroke="#10182B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<defs><clipPath id="recorte_cabeza_mordida"><path d="M386 64 A160 160 0 1 0 445 132 C406 135 378 101 386 64Z"/></clipPath>
+<clipPath id="recorte_luz_ambar"><path d="M382.2 64.5 C375 102 402 138 444 135.6 C395 152 354 105 382.2 64.5Z"/></clipPath>
+<clipPath id="recorte_ojo_der"><ellipse cx="284" cy="201" rx="23" ry="23"/></clipPath>
+<clipPath id="recorte_pupila_der"><ellipse cx="287" cy="201" rx="10" ry="13"/></clipPath>
+<clipPath id="recorte_ojo_izq"><ellipse cx="397" cy="201" rx="19" ry="23"/></clipPath>
+<clipPath id="recorte_pupila_izq"><ellipse cx="400" cy="201" rx="10" ry="13"/></clipPath>
+<clipPath id="recorte_torso"><path d="M174 448 Q173 418 217 407 L282 387 Q321 376 362 390 L410 409 Q435 418 432 457 C422 523 393 593 399 647 L402 678 Q323 703 211 680 Q205 674 212 646 C220 591 185 504 174 448Z"/></clipPath>
+<clipPath id="recorte_corbata_superior"><path d="M331 430 Q342 412 355 426 C353 450 368 465 369 496 A17 17 0 1 1 335 498 C335 469 327 457 331 430Z"/></clipPath>
+<clipPath id="recorte_corbata_medio"><path d="M335 497 A17 17 0 0 1 369 497 C370 524 378 540 382 572 A21 21 0 0 1 340 572 C338 545 336 530 335 497Z"/></clipPath>
+<clipPath id="recorte_corbata_punta"><path d="M340 572 A21 21 0 0 1 382 572 Q386 600 376 632 L346 657 L325 625 Q341 598 340 572Z"/></clipPath>
+<clipPath id="recorte_nudo_corbata"><path d="M322 419 Q335 403 354 409 L362 419 L354 440 L333 442Z"/></clipPath>
+<clipPath id="recorte_cadera"><path d="M213 675 Q304 650 401 675 L420 742 Q420 775 376 779 Q338 778 309 788 Q284 776 235 778 Q188 772 194 736Z"/></clipPath>
+<clipPath id="recorte_muslo_der"><path d="M193.491 736.736 A54 54 0 0 1 300.509 751.264 L259.609 970.784 A43 43 0 0 1 174.391 959.216 Z"/></clipPath>
+<clipPath id="recorte_pantorrilla_der"><path d="M174.9 956.247 A43 43 0 0 1 259.1 973.753 L215.142 1175.346 A41 41 0 0 1 134.858 1158.654 Z"/></clipPath>
+<clipPath id="recorte_tenis_der"><path d="M-65 25 Q-61 -17 -37 -23 Q-10 -30 25 -22 Q42 -20 51 0 L75 30 Q92 48 92 73 Q94 99 14 101 Q-68 101 -74 82 Q-79 67 -65 25Z"/></clipPath>
+<clipPath id="recorte_brazo_der_superior"><path d="M153.29 432.964 A36 36 0 0 1 218.71 463.036 L157.167 584.948 A31 31 0 0 1 100.833 559.052 Z"/></clipPath>
+<clipPath id="recorte_antebrazo_der"><path d="M109.941 596.449 A31 31 0 0 1 148.059 547.551 L270.755 652.072 A24 24 0 0 1 241.245 689.928 Z"/></clipPath>
+<clipPath id="recorte_mano_der_relajada"><ellipse cx="256" cy="671" rx="40" ry="40"/></clipPath>
+<clipPath id="recorte_muslo_izq"><path d="M312.15 748.026 A54 54 0 0 1 419.85 739.974 L424.88 954.794 A43 43 0 0 1 339.12 961.206 Z"/></clipPath>
+<clipPath id="recorte_pantorrilla_izq"><path d="M339.091 960.789 A43 43 0 0 1 424.909 955.211 L435.914 1155.341 A41 41 0 0 1 354.086 1160.659 Z"/></clipPath>
+<clipPath id="recorte_tenis_izq"><path d="M-62 15 Q-61 -23 -41 -24 L18 -25 Q39 -24 57 2 L110 29 Q146 42 144 70 Q145 92 55 95 L-37 93 Q-70 91 -69 74Z"/></clipPath>
+<clipPath id="recorte_brazo_izq_superior"><path d="M375.743 459.067 A36 36 0 0 1 444.257 436.933 L481.499 568.47 A31 31 0 0 1 422.501 587.53 Z"/></clipPath>
+<clipPath id="recorte_antebrazo_izq"><path d="M421.264 582.034 A31 31 0 0 1 482.736 573.966 L496.796 734.877 A24 24 0 0 1 449.204 741.123 Z"/></clipPath>
+<clipPath id="recorte_mano_izq_relajada"><ellipse transform="translate(217 67)" cx="256" cy="671" rx="40" ry="40"/></clipPath>
+<clipPath id="recorte_ojo_der_grande"><ellipse cx="284" cy="201" rx="40" ry="48"/></clipPath><clipPath id="recorte_ojo_izq_grande"><ellipse cx="397" cy="201" rx="33" ry="48"/></clipPath><clipPath id="recorte_mano_der_abierta"><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z"/></clipPath><clipPath id="recorte_mano_der_senalando"><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z"/></clipPath><clipPath id="recorte_mano_der_puno"><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z"/></clipPath><clipPath id="recorte_mano_der_pulgar_arriba"><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z"/></clipPath><clipPath id="recorte_mano_der_celular"><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z"/></clipPath><clipPath id="recorte_mano_der_barbilla"><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z"/></clipPath><clipPath id="recorte_mano_izq_abierta"><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z"/></clipPath><clipPath id="recorte_mano_izq_senalando"><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z"/></clipPath><clipPath id="recorte_mano_izq_puno"><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z"/></clipPath><clipPath id="recorte_mano_izq_pulgar_arriba"><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z"/></clipPath><clipPath id="recorte_mano_izq_celular"><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z"/></clipPath><clipPath id="recorte_mano_izq_barbilla"><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z"/></clipPath><clipPath id="recorte_manga_cruzada_izq"><path d="M391 423 Q421 412 437 443 Q449 495 453 554 Q455 584 433 600 Q417 611 387 602 L241 572 Q217 565 222 540 Q227 514 255 519 L392 540 L376 465 Q370 438 391 423Z"/></clipPath><clipPath id="recorte_manga_cruzada_der"><path d="M163 429 Q189 407 215 428 Q226 441 224 463 L203 539 L376 506 Q400 499 410 520 Q419 542 399 558 L212 608 Q176 618 154 593 Q137 575 148 543 L160 473 Q149 446 163 429Z"/></clipPath></defs><title>Entrega 2 · Cuerpo validado, expresiones y manos · vista 3/4</title><desc>Cuerpo y controles de la entrega 1 preservados. Las piezas nuevas están ocultas por defecto. Alternar display:none / display:inline de los grupos con nombre. Los presets del metadata contienen mostrar y transformaciones, en coordenadas locales de la cabeza. Para cada preset ocultar primero todas las capas de ojos, pupilas, párpados, bocas y extras listadas en grupos_faciales; aplicar las transformaciones tras restablecer cejas y piezas faciales. El neutro conserva los puntos negros. Para brazos cruzados ocultar brazo_der, contorno_brazo_der, brazo_izq y contorno_brazo_izq; mostrar brazos_cruzados. Elegir una única mano por muñeca. Los tres estados de luz son excluyentes; halo es opcional y queda contenido en la cabeza. No quitar las referencias use ni clipPath.</desc>
+<metadata id="configuracion_expresiones">{
+  "version": "entrega_2_34_v5",
+  "grupos_faciales": [
+    "ojo_der",
+    "ojo_der_grande",
+    "pupila_der",
+    "pupila_der_grande",
+    "pupila_der_susto",
+    "parpado_der",
+    "parpado_der_abierto",
+    "parpado_der_medio",
+    "parpado_der_cerrado",
+    "ojo_der_feliz",
+    "ojo_izq",
+    "ojo_izq_grande",
+    "pupila_izq",
+    "pupila_izq_grande",
+    "pupila_izq_susto",
+    "parpado_izq",
+    "parpado_izq_abierto",
+    "parpado_izq_medio",
+    "parpado_izq_cerrado",
+    "ojo_izq_feliz",
+    "boca_cerrada_neutra",
+    "boca_abierta_chica",
+    "boca_abierta_grande",
+    "boca_o",
+    "boca_sonrisa",
+    "boca_triste",
+    "boca_sarcastica_ladeada",
+    "boca_apretada_enojo",
+    "boca_abierta_dientes",
+    "lagrima_der",
+    "lagrima_izq",
+    "lineas_sorpresa",
+    "destello"
+  ],
+  "presets": {
+    "neutro": {
+      "mostrar": [
+        "pupila_der",
+        "pupila_izq",
+        "boca_cerrada_neutra"
+      ],
+      "transformaciones": {}
+    },
+    "coqueto": {
+      "mostrar": [
+        "pupila_der",
+        "pupila_izq",
+        "boca_sonrisa"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 1) rotate(-7 284 160)",
+        "ceja_izq": "translate(0 -8) rotate(-15 397 160)"
+      }
+    },
+    "feliz": {
+      "mostrar": [
+        "ojo_der_feliz",
+        "ojo_izq_feliz",
+        "boca_abierta_grande",
+        "destello"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 -18) rotate(-4 284 160)",
+        "ceja_izq": "translate(-5 -12) rotate(2 397 160)"
+      }
+    },
+    "enojado": {
+      "mostrar": [
+        "pupila_der",
+        "pupila_izq",
+        "boca_abierta_dientes"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 19) rotate(26 284 160)",
+        "ceja_izq": "translate(0 19) rotate(-26 397 160)"
+      }
+    },
+    "determinado": {
+      "mostrar": [
+        "pupila_der",
+        "pupila_izq",
+        "boca_cerrada_neutra"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 10) rotate(18 284 160)",
+        "ceja_izq": "translate(0 10) rotate(-18 397 160)"
+      }
+    },
+    "triste": {
+      "mostrar": [
+        "ojo_der_grande",
+        "pupila_der_grande",
+        "parpado_der_abierto",
+        "ojo_izq_grande",
+        "pupila_izq_grande",
+        "parpado_izq_abierto",
+        "boca_triste",
+        "lagrima_der",
+        "lagrima_izq"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 -25) rotate(-24 284 160)",
+        "ceja_izq": "translate(-9 -17) rotate(20 397 160)"
+      }
+    },
+    "asustado": {
+      "mostrar": [
+        "ojo_der_grande",
+        "pupila_der_susto",
+        "parpado_der_abierto",
+        "ojo_izq_grande",
+        "pupila_izq_susto",
+        "parpado_izq_abierto",
+        "boca_abierta_grande"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 -27) rotate(-19 284 160)",
+        "ceja_izq": "translate(-13 -18) rotate(18 397 160)"
+      }
+    },
+    "sorprendido": {
+      "mostrar": [
+        "ojo_der_grande",
+        "pupila_der_susto",
+        "parpado_der_abierto",
+        "ojo_izq_grande",
+        "pupila_izq_susto",
+        "parpado_izq_abierto",
+        "boca_o",
+        "lineas_sorpresa"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 -31) rotate(-4 284 160)",
+        "ceja_izq": "translate(-11 -20) rotate(4 397 160)"
+      }
+    },
+    "sarcastico": {
+      "mostrar": [
+        "pupila_der",
+        "parpado_der_cerrado",
+        "ojo_izq_grande",
+        "pupila_izq_grande",
+        "parpado_izq_abierto",
+        "boca_sarcastica_ladeada"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 8) rotate(8 284 160)",
+        "ceja_izq": "translate(-17 -23) rotate(-19 397 160)",
+        "parpado_der_cerrado": "translate(0 -10) translate(284 201) scale(.63 1) translate(-284 -201)",
+        "ojo_izq_grande": "translate(397 201) scale(1.10 1.08) translate(-397 -201)",
+        "parpado_izq_abierto": "translate(397 201) scale(1.10 1.08) translate(-397 -201)",
+        "pupila_der": "translate(287 201) scale(1 .68) translate(-287 -201)"
+      }
+    },
+    "enojo_contenido": {
+      "mostrar": [
+        "pupila_der",
+        "pupila_izq",
+        "boca_apretada_enojo"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 15) rotate(24 284 160)",
+        "ceja_izq": "translate(0 15) rotate(-24 397 160)"
+      }
+    },
+    "semicerrado": {
+      "mostrar": [
+        "ojo_der_grande",
+        "pupila_der_grande",
+        "parpado_der_medio",
+        "ojo_izq_grande",
+        "pupila_izq_grande",
+        "parpado_izq_medio",
+        "boca_cerrada_neutra"
+      ],
+      "transformaciones": {
+        "ceja_der": "translate(0 -18)",
+        "ceja_izq": "translate(-10 -14)"
+      }
+    },
+    "parpadeo": {
+      "mostrar": [
+        "parpado_der_cerrado",
+        "parpado_izq_cerrado",
+        "boca_cerrada_neutra"
+      ],
+      "transformaciones": {}
+    }
+  },
+  "luz": {
+    "normal": [
+      "luz_ambar"
+    ],
+    "intensa": [
+      "luz_ambar_intensa",
+      "halo_luz_ambar"
+    ],
+    "apagada": [
+      "luz_ambar_apagada"
+    ]
+  },
+  "manos": {
+    "der": [
+      "mano_der_relajada",
+      "mano_der_abierta",
+      "mano_der_senalando",
+      "mano_der_puno",
+      "mano_der_pulgar_arriba",
+      "mano_der_celular",
+      "mano_der_barbilla"
+    ],
+    "izq": [
+      "mano_izq_relajada",
+      "mano_izq_abierta",
+      "mano_izq_senalando",
+      "mano_izq_puno",
+      "mano_izq_pulgar_arriba",
+      "mano_izq_celular",
+      "mano_izq_barbilla"
+    ]
+  },
+  "pose_pensando": {
+    "mostrar": [
+      "mano_der_barbilla"
+    ],
+    "ocultar": [
+      "mano_der_relajada"
+    ],
+    "transformaciones": {
+      "control_hombro_der": "rotate(-94.010 186 448)",
+      "control_codo_der": "rotate(-2.352 129 572)",
+      "control_muneca_der": "rotate(77 256 671)"
+    },
+    "orden_de_capas": "Mover control_cabeza antes de contorno_brazo_der para que la mano quede frente al rostro solamente en esta pose."
+  },
+  "brazos_cruzados": {
+    "ocultar": [
+      "brazo_der",
+      "contorno_brazo_der",
+      "brazo_izq",
+      "contorno_brazo_izq"
+    ],
+    "mostrar": [
+      "brazos_cruzados"
+    ]
+  },
+  "pupila_grande": {
+    "der": {
+      "desplazamiento_recomendado_x": [
+        -18,
+        18
+      ],
+      "desplazamiento_recomendado_y": [
+        -25,
+        25
+      ]
+    },
+    "izq": {
+      "desplazamiento_recomendado_x": [
+        -13,
+        13
+      ],
+      "desplazamiento_recomendado_y": [
+        -25,
+        25
+      ]
+    }
+  },
+  "nota": "Para subtipo abierto mostrar ojo_grande, pupila_grande (o susto) y parpado_abierto. Para medio sustituir parpado_abierto por parpado_medio. Para cerrado ocultar ojo y pupila, mostrar parpado_cerrado. Los rangos son recomendaciones para evitar salir del blanco. Los estados son capas intercambiables, no un timeline preanimado."
+}</metadata><g id="sombra_piso" inkscape:label="sombra_piso" inkscape:groupmode="layer">
+<ellipse cx="313" cy="1286" rx="302" ry="32" fill="#D9E3F0" stroke="none"/>
+</g>
+<g id="personaje" inkscape:label="personaje" inkscape:groupmode="layer">
+<g id="contorno_pantalon" inkscape:label="contorno_pantalon" inkscape:groupmode="layer" stroke="#10182B" stroke-width="9">
+<use xlink:href="#control_pelvis"/>
+</g>
+<g id="pantalon" inkscape:label="pantalon" inkscape:groupmode="layer" stroke="none">
+<g id="control_pelvis" inkscape:label="control_pelvis" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="710">
+<g id="control_cadera_izq" inkscape:label="control_cadera_izq" inkscape:groupmode="layer" data-pivot-x="366" data-pivot-y="744">
+<g id="muslo_izq" inkscape:label="muslo_izq" inkscape:groupmode="layer" data-pivot-x="366" data-pivot-y="744">
+<path d="M312.15 748.026 A54 54 0 0 1 419.85 739.974 L424.88 954.794 A43 43 0 0 1 339.12 961.206 Z" fill="#E1E5ED"/><g clip-path="url(#recorte_muslo_izq)" stroke="none"><path d="M286 740 L322 762 Q365 856 361 978 L292 988Z" fill="#B5BFD2" stroke="none"/><path d="M402 812 L415 908 L417 804Z" fill="#F9FAFF" stroke="none"/></g>
+</g>
+<g id="control_rodilla_izq" inkscape:label="control_rodilla_izq" inkscape:groupmode="layer" data-pivot-x="382" data-pivot-y="958">
+<g id="pantorrilla_izq" inkscape:label="pantorrilla_izq" inkscape:groupmode="layer" data-pivot-x="382" data-pivot-y="958">
+<path d="M339.091 960.789 A43 43 0 0 1 424.909 955.211 L435.914 1155.341 A41 41 0 0 1 354.086 1160.659 Z" fill="#E1E5ED"/><g clip-path="url(#recorte_pantorrilla_izq)" stroke="none"><path d="M300 890 L350 916 Q355 953 391 968 L363 962 Q363 1059 382 1138 L404 1149 L312 1180Z" fill="#B5BFD2" stroke="none"/><path d="M405 982 L419 1119 L429 1003Z" fill="#F9FAFF" stroke="none"/></g>
+</g>
+<g id="control_tobillo_izq" inkscape:label="control_tobillo_izq" inkscape:groupmode="layer" data-pivot-x="395" data-pivot-y="1186">
+<g id="tenis_izq" inkscape:label="tenis_izq" inkscape:groupmode="layer" data-pivot-x="395" data-pivot-y="1186">
+<g transform="translate(395 1186) scale(.89)"><path d="M-62 15 Q-61 -23 -41 -24 L18 -25 Q39 -24 57 2 L110 29 Q146 42 144 70 Q145 92 55 95 L-37 93 Q-70 91 -69 74Z" fill="#FFFFFF" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_tenis_izq)" stroke="none"><path d="M-80 -34 L-15 -30 L-11 19 L-20 49 L54 67 L155 51 V114 H-85Z" fill="#CCD4E7" stroke="none"/><path d="M-74 77 Q72 102 146 68 V120 H-74Z" fill="#A5B3CB" stroke="none"/></g><path d="M-62 15 Q-61 -23 -41 -24 L18 -25 Q39 -24 57 2 L110 29 Q146 42 144 70 Q145 92 55 95 L-37 93 Q-70 91 -69 74Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-68 64 Q60 94 143 57" fill="none" stroke="#10182B" stroke-width="3.6"/><path d="M-58 9 Q-12 51 12 25 Q28 4 54 2 M27 38 Q53 16 81 16 M50 50 Q79 26 103 26" fill="none" stroke="#909BB7" stroke-width="3.6"/></g>
+</g>
+
+</g>
+
+</g>
+
+</g>
+<g id="control_cadera_der" inkscape:label="control_cadera_der" inkscape:groupmode="layer" data-pivot-x="247" data-pivot-y="744">
+<g id="muslo_der" inkscape:label="muslo_der" inkscape:groupmode="layer" data-pivot-x="247" data-pivot-y="744">
+<path d="M193.491 736.736 A54 54 0 0 1 300.509 751.264 L259.609 970.784 A43 43 0 0 1 174.391 959.216 Z" fill="#E1E5ED"/><g clip-path="url(#recorte_muslo_der)" stroke="none"><path d="M314 739 C270 831 254 925 229 966 L267 998 L319 796Z" fill="#B5BFD2" stroke="none"/><path d="M192 802 L207 811 L173 933Z" fill="#F9FAFF" stroke="none"/></g>
+</g>
+<g id="control_rodilla_der" inkscape:label="control_rodilla_der" inkscape:groupmode="layer" data-pivot-x="217" data-pivot-y="965">
+<g id="pantorrilla_der" inkscape:label="pantorrilla_der" inkscape:groupmode="layer" data-pivot-x="217" data-pivot-y="965">
+<path d="M174.9 956.247 A43 43 0 0 1 259.1 973.753 L215.142 1175.346 A41 41 0 0 1 134.858 1158.654 Z" fill="#E1E5ED"/><g clip-path="url(#recorte_pantorrilla_der)" stroke="none"><path d="M194 961 Q219 978 236 977 Q222 1055 189 1136 L164 1145 Q210 1139 238 1164 L273 903 L258 908 L232 968Z" fill="#B5BFD2" stroke="none"/><path d="M167 982 L146 1112 L185 998Z" fill="#F9FAFF" stroke="none"/></g>
+</g>
+<g id="control_tobillo_der" inkscape:label="control_tobillo_der" inkscape:groupmode="layer" data-pivot-x="175" data-pivot-y="1195">
+<g id="tenis_der" inkscape:label="tenis_der" inkscape:groupmode="layer" data-pivot-x="175" data-pivot-y="1195">
+<g transform="translate(175 1195) scale(.89)"><path d="M-65 25 Q-61 -17 -37 -23 Q-10 -30 25 -22 Q42 -20 51 0 L75 30 Q92 48 92 73 Q94 99 14 101 Q-68 101 -74 82 Q-79 67 -65 25Z" fill="#FFFFFF" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_tenis_der)" stroke="none"><path d="M-83 -41 L-30 -26 L-39 19 L-66 56 L-35 68 L58 74 L104 52 V120 H-86Z" fill="#CCD4E7" stroke="none"/><path d="M-70 82 Q0 108 93 76 V120 H-72Z" fill="#A5B3CB" stroke="none"/></g><path d="M-65 25 Q-61 -17 -37 -23 Q-10 -30 25 -22 Q42 -20 51 0 L75 30 Q92 48 92 73 Q94 99 14 101 Q-68 101 -74 82 Q-79 67 -65 25Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-74 67 Q-12 94 91 64" fill="none" stroke="#10182B" stroke-width="3.6"/><path d="M-69 43 Q0 2 86 50 M-40 27 L-33 0 Q-8 -14 31 -2 L52 28 M-30 13 Q-1 2 36 11" fill="none" stroke="#909BB7" stroke-width="3.6"/></g>
+</g>
+
+</g>
+
+</g>
+
+</g>
+<g id="cadera" inkscape:label="cadera" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="710">
+<path d="M213 675 Q304 650 401 675 L420 742 Q420 775 376 779 Q338 778 309 788 Q284 776 235 778 Q188 772 194 736Z" fill="#E1E5ED"/><g clip-path="url(#recorte_cadera)" stroke="none"><path d="M164 661 H440 V760 L392 733 L396 702 Q289 731 156 689Z" fill="#B5BFD2" stroke="none"/><path d="M275 816 Q310 755 321 764 L356 805Z" fill="#B5BFD2" stroke="none"/></g><path d="M330 692 L328 731 Q328 745 316 752 M378 693 Q379 718 406 729" fill="none" stroke="#909BB7" stroke-width="3.2"/>
+</g>
+
+</g>
+
+</g>
+<g id="control_torso" transform="rotate(-1.7 305 685)" inkscape:label="control_torso" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="685">
+<g id="contorno_brazo_izq" inkscape:label="contorno_brazo_izq" inkscape:groupmode="layer" stroke="#10182B" stroke-width="9">
+<use xlink:href="#control_hombro_izq"/>
+</g>
+<g id="brazo_izq" inkscape:label="brazo_izq" inkscape:groupmode="layer" stroke="none">
+<g id="control_hombro_izq" transform="rotate(4 410 448)" inkscape:label="control_hombro_izq" inkscape:groupmode="layer" data-pivot-x="410" data-pivot-y="448">
+<g id="brazo_izq_superior" inkscape:label="brazo_izq_superior" inkscape:groupmode="layer" data-pivot-x="410" data-pivot-y="448">
+<path d="M375.743 459.067 A36 36 0 0 1 444.257 436.933 L481.499 568.47 A31 31 0 0 1 422.501 587.53 Z" fill="#202E43"/><g clip-path="url(#recorte_brazo_izq_superior)" stroke="none"><path d="M354 396 L430 441 L467 578 L420 632Z" fill="#161F36" stroke="none"/><path d="M392 400 Q451 384 455 522Z" fill="#384C65" stroke="none"/></g>
+</g>
+<g id="control_codo_izq" inkscape:label="control_codo_izq" inkscape:groupmode="layer" data-pivot-x="452" data-pivot-y="578">
+<g id="antebrazo_izq" inkscape:label="antebrazo_izq" inkscape:groupmode="layer" data-pivot-x="452" data-pivot-y="578">
+<path d="M421.264 582.034 A31 31 0 0 1 482.736 573.966 L496.796 734.877 A24 24 0 0 1 449.204 741.123 Z" fill="#202E43"/><g clip-path="url(#recorte_antebrazo_izq)" stroke="none"><path d="M401 500 L438 560 L431 542 L468 585 L442 576 L480 754 L414 755Z" fill="#161F36" stroke="none"/><path d="M477 574 L490 665 L490 608Z" fill="#384C65" stroke="none"/></g><path d="M438.762 676.936 Q463.76 667.604 490.32 670.169 L493.183 691.982 Q466.623 689.417 441.625 698.749 Z" fill="#394F68" stroke="#10182B" stroke-width="3.5"/><path d="M441.006 678.659 Q451.392 673.261 463.42 672.691 L466.022 692.521 L443.478 697.497Z" fill="#1A283D" stroke="none" stroke-width="0"/><path d="M486.745 673.664 L488.566 687.545" fill="none" stroke="#627892" stroke-width="2.4"/>
+</g>
+<g id="control_muneca_izq" inkscape:label="control_muneca_izq" inkscape:groupmode="layer" data-pivot-x="473" data-pivot-y="738">
+        <g id="mano_izq_relajada" inkscape:label="mano_izq_relajada" inkscape:groupmode="layer" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq">
+          <ellipse transform="translate(217 67)" cx="256" cy="671" rx="40" ry="40" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_relajada)" stroke="none"><g transform="translate(473 738)"><path d="M-56 -3 C-15 48 39 14 34 -40 L65 -22 L61 64 H-64Z" fill="#82B7DA" stroke="none"/><path d="M-32 -10 Q-26 -30 -9 -31 Q-24 -24 -32 -10" fill="#EAFBFF" stroke="none"/><ellipse cx="-16" cy="-26" rx="3" ry="2" fill="#EAFBFF" stroke="none"/></g></g><ellipse transform="translate(217 67)" cx="256" cy="671" rx="40" ry="40" fill="none" stroke="#10182B" stroke-width="4.5"/>
+        </g>
+        <g id="mano_izq_senalando" inkscape:label="mano_izq_senalando" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq">
+          <g transform="translate(473 738) scale(-1 1)"><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_senalando)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-22 -6 Q-6 -23 13 -18 Q23 -15 24 -4 Q20 8 2 8" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M31 -10 Q24 -14 19 -15" fill="none" stroke="#417193" stroke-width="2.8"/></g></g>
+        <g id="mano_izq_abierta" inkscape:label="mano_izq_abierta" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq">
+          <g transform="translate(473 738) scale(-1 1)"><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_abierta)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-22 -20 Q-7 -10 -5 8" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M18 -22 Q35 -21 39 -14" fill="none" stroke="#417193" stroke-width="2.8"/></g></g>
+
+<g id="mano_izq_puno" inkscape:label="mano_izq_puno" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq"><g transform="translate(473 738) scale(-1 1)"><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_puno)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-29 -23 Q-11 -30 8 -22 Q18 -16 16 -7 Q12 4 -6 3" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M-16 -38 L-14 -26" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M4 -39 L5 -25" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M24 -35 L25 -20" fill="none" stroke="#417193" stroke-width="2.8"/></g></g><g id="mano_izq_pulgar_arriba" inkscape:label="mano_izq_pulgar_arriba" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq"><g transform="translate(473 738) scale(-1 1)"><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_pulgar_arriba)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M13 -35 Q3 -24 -5 -13" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M20 -21 Q29 -24 36 -20" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M23 -6 Q32 -10 39 -7" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M21 9 Q30 6 38 8" fill="none" stroke="#417193" stroke-width="2.8"/></g></g><g id="mano_izq_celular" inkscape:label="mano_izq_celular" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq"><g transform="translate(473 738) scale(-1 1)"><g id="celular_izq" inkscape:label="celular_izq" inkscape:groupmode="layer" data-pivot-x="27" data-pivot-y="-36"><rect x="-3" y="-104" width="60" height="112" rx="9" fill="#202E43" stroke="#10182B" stroke-width="4.5"/><rect x="3" y="-96" width="48" height="92" rx="4" fill="#94C0DA" stroke="none" stroke-width="0"/><path d="M3 -96 H51 L3 -53Z" fill="#D9EFFB" stroke="none" stroke-width="0"/><rect x="19" y="-100" width="15" height="2.6" rx="1.3" fill="#10182B" stroke="none" stroke-width="0"/></g><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_celular)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-29 -7 Q-10 -20 6 -13 Q18 -7 14 5 Q10 16 -9 12" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M1 -18 Q12 -29 36 -25 Q48 -22 44 -11 Q42 -5 30 -5 L12 -5" fill="#BDE3F8" stroke="#10182B" stroke-width="3.6"/></g></g><g id="mano_izq_barbilla" inkscape:label="mano_izq_barbilla" inkscape:groupmode="layer" style="display:none" data-pivot-x="473" data-pivot-y="738" data-state-group="manos_izq"><g transform="translate(473 738) scale(-1 1)"><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_izq_barbilla)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-19 -13 Q0 -26 18 -18" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M21 -16 Q12 -7 6 2" fill="none" stroke="#417193" stroke-width="2.8"/></g></g></g>
+
+</g>
+
+</g>
+
+</g>
+<g id="torso" inkscape:label="torso" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="685">
+<path d="M174 448 Q173 418 217 407 L282 387 Q321 376 362 390 L410 409 Q435 418 432 457 C422 523 393 593 399 647 L402 678 Q323 703 211 680 Q205 674 212 646 C220 591 185 504 174 448Z" fill="#202E43" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_torso)" stroke="none"><path d="M152 404 Q264 401 236 532 L220 584 L269 608 L224 602 Q261 683 390 660 L363 642 Q430 662 410 574 L404 467 L380 399 L448 396 L462 745 H145Z" fill="#161F36" stroke="none"/><path d="M205 425 Q216 419 259 401 L278 430 Q245 408 220 450Z M235 526 Q265 563 281 571 Q249 560 235 526Z M383 409 Q426 418 424 467Z M230 636 Q265 659 311 658 Q273 664 230 636" fill="#384C65" stroke="none"/><path d="M266 404 L304 466 L349 439 L391 455 L375 407Z" fill="#161F36" stroke="none"/></g><path d="M174 448 Q173 418 217 407 L282 387 Q321 376 362 390 L410 409 Q435 418 432 457 C422 523 393 593 399 647 L402 678 Q323 703 211 680 Q205 674 212 646 C220 591 185 504 174 448Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M256 397 L281 382 Q321 395 357 385 L370 395 L381 440 L341 419 L300 451Z" fill="#202E43" stroke="#10182B" stroke-width="4.5"/><path d="M282 387 L337 417 L360 390" fill="none" stroke="#10182B" stroke-width="3.6"/>
+</g>
+<g id="sombra_corbata" inkscape:label="sombra_corbata" inkscape:groupmode="layer" clip-path="url(#recorte_torso)"><use xlink:href="#control_corbata" transform="translate(2 4)" stroke="#10182B" stroke-width="19"/></g>
+<g id="contorno_corbata" inkscape:label="contorno_corbata" inkscape:groupmode="layer" stroke="#10182B" stroke-width="8">
+<use xlink:href="#control_corbata"/>
+</g>
+<g id="corbata" inkscape:label="corbata" inkscape:groupmode="layer" stroke="none">
+<g id="control_corbata" inkscape:label="control_corbata" inkscape:groupmode="layer" data-pivot-x="343" data-pivot-y="428">
+<g id="corbata_superior" inkscape:label="corbata_superior" inkscape:groupmode="layer" data-pivot-x="343" data-pivot-y="428">
+<path d="M331 430 Q342 412 355 426 C353 450 368 465 369 496 A17 17 0 1 1 335 498 C335 469 327 457 331 430Z" fill="#FFB52E"/><g clip-path="url(#recorte_corbata_superior)" stroke="none"><path d="M350 426 Q347 448 362 491 L361 513 L380 504 L365 420Z M337 438 L344 468 L345 438Z" fill="#D08023" stroke="none"/><path d="M332 444 Q330 455 338 474 L336 445Z" fill="#FFE592" stroke="none"/></g>
+</g>
+<g id="control_corbata_medio" inkscape:label="control_corbata_medio" inkscape:groupmode="layer" data-pivot-x="352" data-pivot-y="497">
+<g id="corbata_medio" inkscape:label="corbata_medio" inkscape:groupmode="layer" data-pivot-x="352" data-pivot-y="497">
+<path d="M335 497 A17 17 0 0 1 369 497 C370 524 378 540 382 572 A21 21 0 0 1 340 572 C338 545 336 530 335 497Z" fill="#FFB52E"/><g clip-path="url(#recorte_corbata_medio)" stroke="none"><path d="M358 476 C362 531 375 541 372 596 L405 607 L381 466Z" fill="#D08023" stroke="none"/></g>
+</g>
+<g id="control_corbata_punta" inkscape:label="control_corbata_punta" inkscape:groupmode="layer" data-pivot-x="361" data-pivot-y="572">
+<g id="corbata_punta" inkscape:label="corbata_punta" inkscape:groupmode="layer" data-pivot-x="361" data-pivot-y="572">
+<path d="M340 572 A21 21 0 0 1 382 572 Q386 600 376 632 L346 657 L325 625 Q341 598 340 572Z" fill="#FFB52E"/><g clip-path="url(#recorte_corbata_punta)" stroke="none"><path d="M369 539 Q380 587 367 624 L344 660 L392 636 L403 549Z" fill="#D08023" stroke="none"/><path d="M329 624 Q342 608 345 581 Q344 613 333 628Z" fill="#FFE592" stroke="none"/></g>
+</g>
+
+</g>
+
+</g>
+
+</g>
+
+</g>
+<g id="nudo_corbata" inkscape:label="nudo_corbata" inkscape:groupmode="layer" data-pivot-x="343" data-pivot-y="428">
+<path d="M322 419 Q335 403 354 409 L362 419 L354 440 L333 442Z" fill="#FFB52E" stroke="#10182B" stroke-width="6"/><g clip-path="url(#recorte_nudo_corbata)" stroke="none"><path d="M350 405 L345 435 L323 431 L329 455 L371 442 L372 399Z" fill="#D08023" stroke="none"/><path d="M321 418 L343 412 L326 426Z" fill="#FFE592" stroke="none"/></g><path d="M322 419 Q335 403 354 409 L362 419 L354 440 L333 442Z" fill="none" stroke="#10182B" stroke-width="6"/>
+</g>
+<g id="contorno_brazo_der" inkscape:label="contorno_brazo_der" inkscape:groupmode="layer" stroke="#10182B" stroke-width="9">
+<use xlink:href="#control_hombro_der"/>
+</g>
+<g id="brazo_der" inkscape:label="brazo_der" inkscape:groupmode="layer" stroke="none">
+<g id="control_hombro_der" inkscape:label="control_hombro_der" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448">
+<g id="brazo_der_superior" inkscape:label="brazo_der_superior" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448">
+<path d="M153.29 432.964 A36 36 0 0 1 218.71 463.036 L157.167 584.948 A31 31 0 0 1 100.833 559.052 Z" fill="#202E43"/><g clip-path="url(#recorte_brazo_der_superior)" stroke="none"><path d="M222 415 Q198 502 135 548 Q154 540 162 543 L133 570 L172 593 L256 430Z" fill="#161F36" stroke="none"/><path d="M101 543 Q160 384 201 411 Q168 413 150 457Z" fill="#384C65" stroke="none"/></g>
+</g>
+<g id="control_codo_der" transform="rotate(9 129 572)" inkscape:label="control_codo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572">
+<g id="antebrazo_der" inkscape:label="antebrazo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572">
+<path d="M109.941 596.449 A31 31 0 0 1 148.059 547.551 L270.755 652.072 A24 24 0 0 1 241.245 689.928 Z" fill="#202E43"/><g clip-path="url(#recorte_antebrazo_der)" stroke="none"><path d="M83 522 Q88 590 157 594 L136 577 L185 604 L289 676 L225 727 L62 613Z" fill="#161F36" stroke="none"/><path d="M122 541 Q152 530 193 583 L152 551Z" fill="#384C65" stroke="none"/></g><path d="M188.751 651.544 Q200.004 627.349 220.72 610.532 L238.071 624.058 Q217.355 640.875 206.102 665.069 Z" fill="#394F68" stroke="#10182B" stroke-width="3.5"/><path d="M191.558 651.196 Q195.166 640.061 203.332 631.212 L219.106 643.508 L206.543 662.877Z" fill="#1A283D" stroke="none" stroke-width="0"/><path d="M220.627 615.531 L231.669 624.139" fill="none" stroke="#627892" stroke-width="2.4"/>
+</g>
+<g id="control_muneca_der" inkscape:label="control_muneca_der" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671">
+        <g id="mano_der_relajada" inkscape:label="mano_der_relajada" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der">
+          <ellipse cx="256" cy="671" rx="40" ry="40" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_relajada)" stroke="none"><g transform="translate(256 671)"><path d="M-56 -3 C-15 48 39 14 34 -40 L65 -22 L61 64 H-64Z" fill="#82B7DA" stroke="none"/><path d="M-32 -10 Q-26 -30 -9 -31 Q-24 -24 -32 -10" fill="#EAFBFF" stroke="none"/><ellipse cx="-16" cy="-26" rx="3" ry="2" fill="#EAFBFF" stroke="none"/></g></g><ellipse cx="256" cy="671" rx="40" ry="40" fill="none" stroke="#10182B" stroke-width="4.5"/>
+        </g>
+        <g id="mano_der_senalando" inkscape:label="mano_der_senalando" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der">
+          <g transform="translate(256 671) scale(1 1)"><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_senalando)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-29 27 Q-43 13 -40 -6 Q-38 -27 -17 -35 Q2 -43 23 -35 L79 -35 Q94 -35 94 -22 Q94 -12 79 -10 L38 -10 Q48 3 35 22 Q27 39 0 40 Q-17 39 -29 27Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-22 -6 Q-6 -23 13 -18 Q23 -15 24 -4 Q20 8 2 8" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M31 -10 Q24 -14 19 -15" fill="none" stroke="#417193" stroke-width="2.8"/></g></g>
+        <g id="mano_der_abierta" inkscape:label="mano_der_abierta" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der">
+          <g transform="translate(256 671) scale(1 1)"><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_abierta)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 22 Q-43 8 -39 -13 Q-37 -23 -26 -24 L-31 -52 Q-34 -67 -22 -70 Q-10 -73 -7 -58 L-3 -43 L-2 -65 Q0 -79 12 -77 Q24 -76 23 -62 L21 -40 L32 -56 Q40 -67 49 -59 Q58 -53 52 -41 L39 -14 L55 -22 Q68 -28 73 -17 Q78 -6 65 3 L41 21 Q28 39 0 39 Q-17 39 -30 22Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-22 -20 Q-7 -10 -5 8" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M18 -22 Q35 -21 39 -14" fill="none" stroke="#417193" stroke-width="2.8"/></g></g>
+
+<g id="mano_der_puno" inkscape:label="mano_der_puno" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der"><g transform="translate(256 671) scale(1 1)"><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_puno)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 28 Q-43 15 -41 -8 Q-40 -24 -29 -30 Q-26 -40 -10 -38 Q0 -43 13 -37 Q27 -39 35 -26 Q44 -18 41 1 Q42 24 24 35 Q-3 48 -30 28Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-29 -23 Q-11 -30 8 -22 Q18 -16 16 -7 Q12 4 -6 3" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M-16 -38 L-14 -26" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M4 -39 L5 -25" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M24 -35 L25 -20" fill="none" stroke="#417193" stroke-width="2.8"/></g></g><g id="mano_der_pulgar_arriba" inkscape:label="mano_der_pulgar_arriba" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der"><g transform="translate(256 671) scale(1 1)"><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_pulgar_arriba)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-30 28 Q-42 15 -39 -9 Q-38 -22 -24 -29 Q-16 -36 -14 -49 L-13 -66 Q-11 -82 2 -80 Q15 -79 15 -64 L13 -35 Q22 -38 32 -30 Q42 -24 40 -5 L39 15 Q38 32 20 38 Q-9 48 -30 28Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M13 -35 Q3 -24 -5 -13" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M20 -21 Q29 -24 36 -20" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M23 -6 Q32 -10 39 -7" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M21 9 Q30 6 38 8" fill="none" stroke="#417193" stroke-width="2.8"/></g></g><g id="mano_der_celular" inkscape:label="mano_der_celular" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der"><g transform="translate(256 671) scale(1 1)"><g id="celular_der" inkscape:label="celular_der" inkscape:groupmode="layer" data-pivot-x="27" data-pivot-y="-36"><rect x="-3" y="-104" width="60" height="112" rx="9" fill="#202E43" stroke="#10182B" stroke-width="4.5"/><rect x="3" y="-96" width="48" height="92" rx="4" fill="#94C0DA" stroke="none" stroke-width="0"/><path d="M3 -96 H51 L3 -53Z" fill="#D9EFFB" stroke="none" stroke-width="0"/><rect x="19" y="-100" width="15" height="2.6" rx="1.3" fill="#10182B" stroke="none" stroke-width="0"/></g><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_celular)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-31 29 Q-44 16 -40 -7 Q-39 -23 -23 -29 L3 -35 Q20 -42 33 -30 L40 -17 Q50 3 36 25 Q24 40 -2 40 Q-19 40 -31 29Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-29 -7 Q-10 -20 6 -13 Q18 -7 14 5 Q10 16 -9 12" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M1 -18 Q12 -29 36 -25 Q48 -22 44 -11 Q42 -5 30 -5 L12 -5" fill="#BDE3F8" stroke="#10182B" stroke-width="3.6"/></g></g><g id="mano_der_barbilla" inkscape:label="mano_der_barbilla" inkscape:groupmode="layer" style="display:none" data-pivot-x="256" data-pivot-y="671" data-state-group="manos_der"><g transform="translate(256 671) scale(1 1)"><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><g clip-path="url(#recorte_mano_der_barbilla)" stroke="none"><path d="M-48 -7 Q-33 27 -9 23 Q34 28 48 -18 L103 -41 L110 53 L-54 55Z" fill="#82B7DA" stroke="none" stroke-width="0"/><path d="M-35 -12 Q-30 -28 -16 -31 Q-27 -21 -35 -12Z" fill="#EAFBFF" stroke="none" stroke-width="0"/></g><path d="M-32 25 Q-42 13 -40 -5 Q-39 -24 -23 -32 Q-8 -41 2 -39 L27 -54 Q42 -62 50 -51 Q59 -40 45 -31 L22 -16 Q24 -9 33 -10 Q45 -13 48 -2 Q50 9 39 14 L26 29 Q15 41 -7 40 Q-20 40 -32 25Z" fill="none" stroke="#10182B" stroke-width="4.5"/><path d="M-19 -13 Q0 -26 18 -18" fill="none" stroke="#417193" stroke-width="2.8"/><path d="M21 -16 Q12 -7 6 2" fill="none" stroke="#417193" stroke-width="2.8"/></g></g></g>
+
+</g>
+
+</g>
+
+</g>
+  <g id="brazos_cruzados" inkscape:label="brazos_cruzados" inkscape:groupmode="layer" style="display:none" data-pivot-x="305" data-pivot-y="525"><g id="cruzado_izq" inkscape:label="cruzado_izq" inkscape:groupmode="layer"><g id="manga_cruzada_izq" inkscape:label="manga_cruzada_izq" inkscape:groupmode="layer"><path d="M391 423 Q421 412 437 443 Q449 495 453 554 Q455 584 433 600 Q417 611 387 602 L241 572 Q217 565 222 540 Q227 514 255 519 L392 540 L376 465 Q370 438 391 423Z" fill="#202E43" stroke="#10182B" stroke-width="5"/><g clip-path="url(#recorte_manga_cruzada_izq)" stroke="none"><path d="M419 421 Q426 500 425 551 Q420 574 391 574 L224 541 L214 590 L458 630 L481 454Z" fill="#161F36" stroke="none" stroke-width="0"/><path d="M393 426 Q415 418 429 444 L437 488 Q420 455 402 452Z M246 524 L385 545 L352 548Z" fill="#384C65" stroke="none" stroke-width="0"/></g><path d="M391 423 Q421 412 437 443 Q449 495 453 554 Q455 584 433 600 Q417 611 387 602 L241 572 Q217 565 222 540 Q227 514 255 519 L392 540 L376 465 Q370 438 391 423Z" fill="none" stroke="#10182B" stroke-width="4.5"/></g><g id="mano_cruzada_izq" inkscape:label="mano_cruzada_izq" inkscape:groupmode="layer" data-pivot-x="239" data-pivot-y="548"><ellipse cx="239" cy="548" rx="35" ry="35" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><path d="M208 558 Q239 586 271 543 Q272 585 239 583 Q215 582 208 558Z" fill="#82B7DA" stroke="none" stroke-width="0"/></g></g><g id="cruzado_der" inkscape:label="cruzado_der" inkscape:groupmode="layer"><g id="manga_cruzada_der" inkscape:label="manga_cruzada_der" inkscape:groupmode="layer"><path d="M163 429 Q189 407 215 428 Q226 441 224 463 L203 539 L376 506 Q400 499 410 520 Q419 542 399 558 L212 608 Q176 618 154 593 Q137 575 148 543 L160 473 Q149 446 163 429Z" fill="#202E43" stroke="#10182B" stroke-width="5"/><g clip-path="url(#recorte_manga_cruzada_der)" stroke="none"><path d="M164 429 Q170 503 167 550 Q166 569 191 577 L409 528 L426 567 L208 633 L121 614 L125 440Z" fill="#161F36" stroke="none" stroke-width="0"/><path d="M166 432 Q189 416 204 435 Q171 454 168 494Z M202 541 Q270 531 351 514 L340 526 L233 550Z" fill="#384C65" stroke="none" stroke-width="0"/></g><path d="M163 429 Q189 407 215 428 Q226 441 224 463 L203 539 L376 506 Q400 499 410 520 Q419 542 399 558 L212 608 Q176 618 154 593 Q137 575 148 543 L160 473 Q149 446 163 429Z" fill="none" stroke="#10182B" stroke-width="4.5"/></g><g id="mano_cruzada_der" inkscape:label="mano_cruzada_der" inkscape:groupmode="layer" data-pivot-x="384" data-pivot-y="527"><ellipse cx="384" cy="527" rx="35" ry="35" fill="#BDE3F8" stroke="#10182B" stroke-width="4.5"/><path d="M353 537 Q384 565 416 522 Q417 564 384 562 Q360 561 353 537Z" fill="#82B7DA" stroke="none" stroke-width="0"/></g><g id="puno_cruzado_der" inkscape:label="puno_cruzado_der" inkscape:groupmode="layer"><path d="M349 512 L368 508 Q365 530 381 554 L361 560 Q346 537 349 512Z" fill="#394F68" stroke="#10182B" stroke-width="3.4"/><path d="M351 539 L370 536 L379 554 L361 560Z" fill="#161F36" stroke="none" stroke-width="0"/></g></g></g><g id="control_cabeza" transform="rotate(-2 300 382)" inkscape:label="control_cabeza" inkscape:groupmode="layer" data-pivot-x="300" data-pivot-y="382">
+    <g id="cabeza_mordida" inkscape:label="cabeza_mordida" inkscape:groupmode="layer">
+      <path d="M386 64 A160 160 0 1 0 445 132 C406 135 378 101 386 64Z" fill="#BDE3F8" stroke-width="4.5"/><g clip-path="url(#recorte_cabeza_mordida)" stroke="none"><path d="M125 219 C180 321 316 340 398 250 Q451 191 416 106 L490 90 V400 H126Z" fill="#82B7DA" stroke="none"/><path d="M196 325 Q379 411 453 192 Q422 381 269 370Z" fill="#739DC7" stroke="none"/><path d="M163 140 Q189 83 257 65 Q201 85 163 140Z" fill="#EAFBFF" stroke="none"/><path d="M219 85 Q228 77 242 76 Q246 81 226 87 Q216 89 219 85" fill="#FFFFFF" stroke="none"/><ellipse cx="251" cy="75" rx="3" ry="2" fill="#EAFBFF" stroke="none"/></g><path d="M386 64 A160 160 0 1 0 445 132 C406 135 378 101 386 64Z" fill="none" stroke-width="4.5"/>
+    </g>
+    <g id="halo_luz_ambar" inkscape:label="halo_luz_ambar" inkscape:groupmode="layer" style="display:none"><g clip-path="url(#recorte_cabeza_mordida)"><path d="M386 62 Q347 75 351 115 Q364 164 443 162 L455 131 Q399 146 386 62Z" fill="#FFB52E" stroke="none" stroke-width="0" opacity=".14"/><path d="M385 63 Q367 81 368 111 Q378 151 449 150 L445 132 Q394 139 385 63Z" fill="#FFD469" stroke="none" stroke-width="0" opacity=".24"/></g></g><g id="luz_ambar" inkscape:label="luz_ambar" inkscape:groupmode="layer" data-state-group="luz_mordida">
+      <path d="M382.2 64.5 C375 102 402 138 444 135.6 C395 152 354 105 382.2 64.5Z" fill="#FFB000" stroke="none" stroke-width="0"/><g clip-path="url(#recorte_luz_ambar)" stroke="none"><path d="M378 76 Q375 128 435 137 Q389 122 378 76" fill="#FFE592" stroke="none"/></g>
+    </g>
+    <g id="luz_ambar_intensa" inkscape:label="luz_ambar_intensa" inkscape:groupmode="layer" style="display:none" data-state-group="luz_mordida"><path d="M382.2 64.5 C375 102 402 138 444 135.6 C395 152 354 105 382.2 64.5Z" fill="#FFC139" stroke="none" stroke-width="0"/><path d="M382 79 Q380 129 435 136 Q389 121 382 79Z" fill="#FFF3B0" stroke="none" stroke-width="0"/></g><g id="luz_ambar_apagada" inkscape:label="luz_ambar_apagada" inkscape:groupmode="layer" style="display:none" data-state-group="luz_mordida"><path d="M382.2 64.5 C375 102 402 138 444 135.6 C395 152 354 105 382.2 64.5Z" fill="#57677D" stroke="none" stroke-width="0"/><path d="M382 79 Q380 129 435 136 Q389 121 382 79Z" fill="#7F8B9F" stroke="none" stroke-width="0"/></g><g id="ojo_der" style="display:none" inkscape:label="ojo_der" inkscape:groupmode="layer" data-pivot-x="284" data-pivot-y="201" data-state-group="ojos_der">
+      <ellipse cx="284" cy="201" rx="23" ry="23" fill="#FFFFFF" stroke-width="3.2"/><g clip-path="url(#recorte_ojo_der)" stroke="none"><path d="M240 173 H430 V198 Q350 192 240 200Z" fill="#CDD8E7" stroke="none"/></g><ellipse cx="284" cy="201" rx="23" ry="23" fill="none" stroke-width="3.2"/>
+    </g>
+    <g id="ojo_der_grande" inkscape:label="ojo_der_grande" inkscape:groupmode="layer" style="display:none" data-pivot-x="284" data-pivot-y="201" data-state-group="ojos_der"><ellipse cx="284" cy="201" rx="40" ry="48" fill="#FFFFFF" stroke="#10182B" stroke-width="4.6"/><g clip-path="url(#recorte_ojo_der_grande)" stroke="none"><path d="M242 153 Q284 154 326 153 L326 174 Q284 165 242 176Z" fill="#D8E2ED" stroke="none" stroke-width="0"/></g><ellipse cx="284" cy="201" rx="40" ry="48" fill="none" stroke="#10182B" stroke-width="4.5"/></g><g id="pupila_der" inkscape:label="pupila_der" inkscape:groupmode="layer" data-pivot-x="284" data-pivot-y="201" data-state-group="pupilas_der">
+      <circle cx="287" cy="201" r="7" fill="#000000" stroke="none"/>
+    </g>
+    <g id="pupila_der_grande" inkscape:label="pupila_der_grande" inkscape:groupmode="layer" style="display:none" data-pivot-x="287" data-pivot-y="201" data-state-group="pupilas_der"><ellipse cx="287" cy="201" rx="14" ry="16" fill="#10182B" stroke="none" stroke-width="0"/><ellipse cx="283" cy="195" rx="3.5" ry="3.5" fill="#FFFFFF" stroke="none" stroke-width="0"/></g><g id="pupila_der_susto" inkscape:label="pupila_der_susto" inkscape:groupmode="layer" style="display:none" data-pivot-x="287" data-pivot-y="201" data-state-group="pupilas_der"><ellipse cx="287" cy="201" rx="5" ry="6" fill="#10182B" stroke="none" stroke-width="0"/></g><g id="parpado_der" style="display:none" inkscape:label="parpado_der" inkscape:groupmode="layer" data-pivot-x="284" data-pivot-y="201" data-state-group="parpados_der">
+      <path d="M257 189 v-32 h54 v32Z" fill="#BDE3F8" stroke-width="0"/>
+      <path d="M258 189 q26 -3 52 0" fill="#10182B" stroke-width="3.6"/>
+    </g>
+    <g id="parpado_der_abierto" inkscape:label="parpado_der_abierto" inkscape:groupmode="layer" style="display:none" data-pivot-x="284" data-pivot-y="201" data-state-group="parpados_der"><path d="M244 201 Q244 153 284 153 Q324 153 324 201" fill="none" stroke="#10182B" stroke-width="4.2"/></g><g id="parpado_der_medio" inkscape:label="parpado_der_medio" inkscape:groupmode="layer" style="display:none" data-pivot-x="284" data-pivot-y="201" data-state-group="parpados_der"><path d="M244 201 A40 48 0 0 1 324 201 Q284 195 244 201Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4"/></g><g id="parpado_der_cerrado" inkscape:label="parpado_der_cerrado" inkscape:groupmode="layer" style="display:none" data-pivot-x="284" data-pivot-y="201" data-state-group="parpados_der"><path d="M247 198 Q284 208 321 198" fill="none" stroke="#10182B" stroke-width="7"/></g><g id="ojo_der_feliz" inkscape:label="ojo_der_feliz" inkscape:groupmode="layer" style="display:none" data-pivot-x="284" data-pivot-y="201" data-state-group="ojos_der"><path d="M248 202 Q284 150 320 202" fill="none" stroke="#10182B" stroke-width="9"/></g><g id="ceja_der" inkscape:label="ceja_der" inkscape:groupmode="layer" data-pivot-x="284" data-pivot-y="160">
+      <path d="M260 165 q16 -18 44 -9 q8 2 5 9 Q284 159 263 167Z" fill="#10182B" stroke="none"/>
+    </g>
+    <g id="ojo_izq" style="display:none" inkscape:label="ojo_izq" inkscape:groupmode="layer" data-pivot-x="397" data-pivot-y="201" data-state-group="ojos_izq">
+      <ellipse cx="397" cy="201" rx="19" ry="23" fill="#FFFFFF" stroke-width="3.2"/><g clip-path="url(#recorte_ojo_izq)" stroke="none"><path d="M240 173 H430 V198 Q350 192 240 200Z" fill="#CDD8E7" stroke="none"/></g><ellipse cx="397" cy="201" rx="19" ry="23" fill="none" stroke-width="3.2"/>
+    </g>
+    <g id="ojo_izq_grande" inkscape:label="ojo_izq_grande" inkscape:groupmode="layer" style="display:none" data-pivot-x="397" data-pivot-y="201" data-state-group="ojos_izq"><ellipse cx="397" cy="201" rx="33" ry="48" fill="#FFFFFF" stroke="#10182B" stroke-width="4.6"/><g clip-path="url(#recorte_ojo_izq_grande)" stroke="none"><path d="M362 153 Q397 154 432 153 L432 174 Q397 165 362 176Z" fill="#D8E2ED" stroke="none" stroke-width="0"/></g><ellipse cx="397" cy="201" rx="33" ry="48" fill="none" stroke="#10182B" stroke-width="4.5"/></g><g id="pupila_izq" inkscape:label="pupila_izq" inkscape:groupmode="layer" data-pivot-x="397" data-pivot-y="201" data-state-group="pupilas_izq">
+      <circle cx="400" cy="201" r="7" fill="#000000" stroke="none"/>
+    </g>
+    <g id="pupila_izq_grande" inkscape:label="pupila_izq_grande" inkscape:groupmode="layer" style="display:none" data-pivot-x="400" data-pivot-y="201" data-state-group="pupilas_izq"><ellipse cx="400" cy="201" rx="14" ry="16" fill="#10182B" stroke="none" stroke-width="0"/><ellipse cx="396" cy="195" rx="3.5" ry="3.5" fill="#FFFFFF" stroke="none" stroke-width="0"/></g><g id="pupila_izq_susto" inkscape:label="pupila_izq_susto" inkscape:groupmode="layer" style="display:none" data-pivot-x="400" data-pivot-y="201" data-state-group="pupilas_izq"><ellipse cx="400" cy="201" rx="5" ry="6" fill="#10182B" stroke="none" stroke-width="0"/></g><g id="parpado_izq" style="display:none" inkscape:label="parpado_izq" inkscape:groupmode="layer" data-pivot-x="397" data-pivot-y="201" data-state-group="parpados_izq">
+      <path d="M374 189 v-32 h46 v32Z" fill="#BDE3F8" stroke-width="0"/>
+      <path d="M375 189 q22 -3 44 0" fill="#10182B" stroke-width="3.6"/>
+    </g>
+    <g id="parpado_izq_abierto" inkscape:label="parpado_izq_abierto" inkscape:groupmode="layer" style="display:none" data-pivot-x="397" data-pivot-y="201" data-state-group="parpados_izq"><path d="M364 201 Q364 153 397 153 Q430 153 430 201" fill="none" stroke="#10182B" stroke-width="4.2"/></g><g id="parpado_izq_medio" inkscape:label="parpado_izq_medio" inkscape:groupmode="layer" style="display:none" data-pivot-x="397" data-pivot-y="201" data-state-group="parpados_izq"><path d="M364 201 A33 48 0 0 1 430 201 Q397 195 364 201Z" fill="#BDE3F8" stroke="#10182B" stroke-width="4"/></g><g id="parpado_izq_cerrado" inkscape:label="parpado_izq_cerrado" inkscape:groupmode="layer" style="display:none" data-pivot-x="397" data-pivot-y="201" data-state-group="parpados_izq"><path d="M367 198 Q397 208 427 198" fill="none" stroke="#10182B" stroke-width="7"/></g><g id="ojo_izq_feliz" inkscape:label="ojo_izq_feliz" inkscape:groupmode="layer" style="display:none" data-pivot-x="397" data-pivot-y="201" data-state-group="ojos_izq"><path d="M368 202 Q397 150 426 202" fill="none" stroke="#10182B" stroke-width="9"/></g><g id="ceja_izq" inkscape:label="ceja_izq" inkscape:groupmode="layer" data-pivot-x="397" data-pivot-y="160">
+      <path d="M373 165 q16 -18 44 -9 q8 2 5 9 Q397 159 376 167Z" fill="#10182B" stroke="none"/>
+    </g>
+    <g id="boca_cerrada_neutra" inkscape:label="boca_cerrada_neutra" inkscape:groupmode="layer" data-state-group="bocas" data-pivot-x="341" data-pivot-y="261">
+      <path d="M318 261 H363" fill="none" stroke-width="6"/>
+    </g>
+    <g id="boca_abierta_chica" inkscape:label="boca_abierta_chica" inkscape:groupmode="layer" style="display:none" data-state-group="bocas" data-pivot-x="341" data-pivot-y="261">
+      <path d="M323 257 Q341 254 359 257 C357 277 325 277 323 257Z" fill="#482438" stroke-width="6"/>
+    </g>
+    <g id="boca_abierta_grande" inkscape:label="boca_abierta_grande" inkscape:groupmode="layer" style="display:none" data-state-group="bocas" data-pivot-x="341" data-pivot-y="261">
+      <path d="M307 250 Q340 243 373 250 C370 307 310 307 307 250Z" fill="#482438" stroke-width="6"/>
+      <path d="M318 276 Q340 261 362 276 Q341 302 318 276Z" fill="#C75F6A" stroke-width="0"/>
+    </g>
+    <g id="boca_o" inkscape:label="boca_o" inkscape:groupmode="layer" style="display:none" data-state-group="bocas" data-pivot-x="341" data-pivot-y="261">
+      <path d="M341 242 a15 20 0 1 1 -0.01 0Z" fill="#482438" stroke-width="6"/>
+    </g>
+    <g id="boca_sonrisa" inkscape:label="boca_sonrisa" inkscape:groupmode="layer" style="display:none" data-state-group="bocas" data-pivot-x="341" data-pivot-y="261">
+      <path d="M313 254 Q340 282 367 252" fill="none" stroke-width="6"/>
+    </g>
+  <g id="boca_triste" inkscape:label="boca_triste" inkscape:groupmode="layer" style="display:none" data-pivot-x="341" data-pivot-y="261" data-state-group="bocas"><path d="M309 282 Q321 250 344 250 Q366 251 379 282 Q344 271 309 282Z" fill="#482438" stroke="#10182B" stroke-width="5"/><path d="M329 271 Q345 263 360 271 Q345 274 329 271Z" fill="#C75F6A" stroke="none" stroke-width="0"/></g><g id="boca_sarcastica_ladeada" inkscape:label="boca_sarcastica_ladeada" inkscape:groupmode="layer" style="display:none" data-pivot-x="341" data-pivot-y="261" data-state-group="bocas"><path d="M307 262 Q355 280 385 249 Q381 288 345 289 Q323 287 307 262Z" fill="#482438" stroke="#10182B" stroke-width="5"/><path d="M322 269 Q355 276 376 260 Q371 272 361 276 Q340 280 322 269Z" fill="#FFFFFF" stroke="none" stroke-width="0"/></g><g id="boca_apretada_enojo" inkscape:label="boca_apretada_enojo" inkscape:groupmode="layer" style="display:none" data-pivot-x="341" data-pivot-y="261" data-state-group="bocas"><path d="M310 257 Q341 248 372 257 L371 271 Q341 275 311 271Z" fill="#FFFFFF" stroke="#10182B" stroke-width="4.5"/><path d="M312 263 Q341 260 371 263" fill="none" stroke="#10182B" stroke-width="2.5"/></g><g id="boca_abierta_dientes" inkscape:label="boca_abierta_dientes" inkscape:groupmode="layer" style="display:none" data-pivot-x="341" data-pivot-y="261" data-state-group="bocas"><path d="M296 247 Q341 235 386 247 Q383 308 341 309 Q299 305 296 247Z" fill="#482438" stroke="#10182B" stroke-width="5.5"/><path d="M300 249 Q341 240 382 249 L380 267 Q341 262 303 267Z" fill="#FFFFFF" stroke="none" stroke-width="0"/><path d="M313 291 Q341 273 370 291 Q340 307 313 291Z" fill="#C75F6A" stroke="none" stroke-width="0"/></g><g id="lagrima_der" inkscape:label="lagrima_der" inkscape:groupmode="layer" style="display:none" data-pivot-x="251" data-pivot-y="237"><path d="M243 229 Q258 230 262 244 Q257 264 267 281 Q280 303 267 312 Q254 320 246 301 Q239 281 241 261 Q233 241 243 229Z" fill="#72C9F4" stroke="#3A93CA" stroke-width="3"/><path d="M247 248 Q243 268 254 289" fill="none" stroke="#D8F6FF" stroke-width="4"/></g><g id="lagrima_izq" inkscape:label="lagrima_izq" inkscape:groupmode="layer" style="display:none" data-pivot-x="419" data-pivot-y="237"><path d="M411 229 Q426 230 430 244 Q425 264 435 281 Q448 303 435 312 Q422 320 414 301 Q407 281 409 261 Q401 241 411 229Z" fill="#72C9F4" stroke="#3A93CA" stroke-width="3"/><path d="M415 248 Q411 268 422 289" fill="none" stroke="#D8F6FF" stroke-width="4"/></g><g id="lineas_sorpresa" inkscape:label="lineas_sorpresa" inkscape:groupmode="layer" style="display:none"><path d="M193 81 L172 58" fill="none" stroke="#10182B" stroke-width="7"/><path d="M178 105 L146 94" fill="none" stroke="#10182B" stroke-width="7"/><path d="M209 63 L200 31" fill="none" stroke="#10182B" stroke-width="7"/></g><g id="destello" inkscape:label="destello" inkscape:groupmode="layer" style="display:none"><path d="M185 124 Q190 105 196 92 Q202 105 206 124 Q222 130 235 135 Q220 139 206 144 Q202 163 196 177 Q189 161 185 144 Q167 140 155 135Z" fill="#FFE592" stroke="#10182B" stroke-width="3.5"/><path d="M196 110 L199 131 L220 135 L199 138 L196 156 L193 138 L174 135 L193 131Z" fill="#FFFFFF" stroke="none" stroke-width="0"/></g></g>
+
+</g>
+
+</g>
+<g id="pivotes" inkscape:label="pivotes" inkscape:groupmode="layer" style="display:none">
+<g id="pivote_cuello_virtual" inkscape:label="pivote_cuello_virtual" inkscape:groupmode="layer" data-pivot-x="300" data-pivot-y="382" transform="rotate(-1.7 305 685)">
+<ellipse cx="300" cy="382" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M286 382h28 M300 368v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_muneca_der" inkscape:label="pivote_muneca_der" inkscape:groupmode="layer" data-pivot-x="256" data-pivot-y="671" transform="rotate(-1.7 305 685) rotate(9 129 572)">
+<ellipse cx="256" cy="671" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M242 671h28 M256 657v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_codo_der" inkscape:label="pivote_codo_der" inkscape:groupmode="layer" data-pivot-x="129" data-pivot-y="572" transform="rotate(-1.7 305 685)">
+<ellipse cx="129" cy="572" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M115 572h28 M129 558v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_hombro_der" inkscape:label="pivote_hombro_der" inkscape:groupmode="layer" data-pivot-x="186" data-pivot-y="448" transform="rotate(-1.7 305 685)">
+<ellipse cx="186" cy="448" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M172 448h28 M186 434v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_muneca_izq" inkscape:label="pivote_muneca_izq" inkscape:groupmode="layer" data-pivot-x="473" data-pivot-y="738" transform="rotate(-1.7 305 685) rotate(4 410 448)">
+<ellipse cx="473" cy="738" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M459 738h28 M473 724v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_codo_izq" inkscape:label="pivote_codo_izq" inkscape:groupmode="layer" data-pivot-x="452" data-pivot-y="578" transform="rotate(-1.7 305 685) rotate(4 410 448)">
+<ellipse cx="452" cy="578" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M438 578h28 M452 564v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_hombro_izq" inkscape:label="pivote_hombro_izq" inkscape:groupmode="layer" data-pivot-x="410" data-pivot-y="448" transform="rotate(-1.7 305 685)">
+<ellipse cx="410" cy="448" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M396 448h28 M410 434v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_tobillo_izq" inkscape:label="pivote_tobillo_izq" inkscape:groupmode="layer" data-pivot-x="395" data-pivot-y="1186">
+<ellipse cx="395" cy="1186" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M381 1186h28 M395 1172v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_rodilla_izq" inkscape:label="pivote_rodilla_izq" inkscape:groupmode="layer" data-pivot-x="382" data-pivot-y="958">
+<ellipse cx="382" cy="958" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M368 958h28 M382 944v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_cadera_izq" inkscape:label="pivote_cadera_izq" inkscape:groupmode="layer" data-pivot-x="366" data-pivot-y="744">
+<ellipse cx="366" cy="744" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M352 744h28 M366 730v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_tobillo_der" inkscape:label="pivote_tobillo_der" inkscape:groupmode="layer" data-pivot-x="175" data-pivot-y="1195">
+<ellipse cx="175" cy="1195" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M161 1195h28 M175 1181v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_rodilla_der" inkscape:label="pivote_rodilla_der" inkscape:groupmode="layer" data-pivot-x="217" data-pivot-y="965">
+<ellipse cx="217" cy="965" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M203 965h28 M217 951v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_cadera_der" inkscape:label="pivote_cadera_der" inkscape:groupmode="layer" data-pivot-x="247" data-pivot-y="744">
+<ellipse cx="247" cy="744" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M233 744h28 M247 730v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_pelvis" inkscape:label="pivote_pelvis" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="710">
+<ellipse cx="305" cy="710" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M291 710h28 M305 696v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_corbata_punta" inkscape:label="pivote_corbata_punta" inkscape:groupmode="layer" data-pivot-x="361" data-pivot-y="572" transform="rotate(-1.7 305 685)">
+<ellipse cx="361" cy="572" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M347 572h28 M361 558v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_corbata_medio" inkscape:label="pivote_corbata_medio" inkscape:groupmode="layer" data-pivot-x="352" data-pivot-y="497" transform="rotate(-1.7 305 685)">
+<ellipse cx="352" cy="497" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M338 497h28 M352 483v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_corbata" inkscape:label="pivote_corbata" inkscape:groupmode="layer" data-pivot-x="343" data-pivot-y="428" transform="rotate(-1.7 305 685)">
+<ellipse cx="343" cy="428" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M329 428h28 M343 414v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+<g id="pivote_torso" inkscape:label="pivote_torso" inkscape:groupmode="layer" data-pivot-x="305" data-pivot-y="685" transform="rotate(-1.7 305 685)">
+<ellipse cx="305" cy="685" rx="10" ry="10" fill="#FFFFFF" stroke="none"/><path d="M291 685h28 M305 671v28" fill="none" stroke="#DE3357" stroke-width="3"/>
+</g>
+
+</g>
+</svg>

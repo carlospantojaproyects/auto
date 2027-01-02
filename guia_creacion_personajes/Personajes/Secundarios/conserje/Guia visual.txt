@@ -1,0 +1,58 @@
+Identidad visual
+Personaje secundario adulto de edad madura, de complexión media. Su apariencia transmite seriedad, cansancio y prudencia. Su diseño debe mantenerse sencillo y económico de animar.
+Anatomía y proporciones
+- Cabeza circular, completa y flotante, sin mordida.
+- Sin cuello, nariz ni orejas visibles.
+- Cabello corto, predominantemente canoso y peinado hacia un lado.
+- Arrugas discretas en la frente y marcas leves de edad.
+- Torso de anchura media.
+- Antebrazos con piel visible.
+- Manos circulares flotantes en reposo.
+- Zapatos separados del pantalón, sin tobillos visibles.
+Vestimenta
+- Camisa de trabajo azul petróleo de manga corta.
+- Dos bolsillos frontales y placa de identificación.
+- Cuello de camisa con interior oscuro, sin piel visible.
+- Pantalón recto gris oscuro.
+- Cinturón negro con hebilla metálica.
+- Zapatos negros de trabajo.
+- Llavero dorado sujeto al cinturón.
+Paleta cromática
+Piel
+#C2916C
+Cabello canoso
+#6D737F
+Camisa
+#264B57
+Pantalón
+#4B515B
+Llaves
+#D99B26
+Calzado
+#292929
+Contornos
+#0B1122
+
+Expresiones faciales
+- Neutro o cauto.
+- Advertencia.
+- Sospechoso.
+- Desentendido.
+- Cansado.
+Los ojos serán puntos negros y las expresiones dependerán principalmente de los movimientos de las cejas, párpados y boca. No utilizar deformaciones exageradas.
+
+Estados de párpados: abierto, semicerrado y cerrado.
+Variantes de manos
+Tres variantes por cada mano:
+- Circular relajada.
+- Palma abierta.
+- Sujetando objetos.
+Accesorios independientes
+- Carrito de mano (diablito).
+- Llavero de cinturón.
+- Llaves de mantenimiento.
+- Trapo de trabajo.
+Tratamiento gráfico
+Contornos gruesos y redondeados, sombras suaves, volumen 2.5D y detalles superficiales limitados. No incorporar texturas realistas ni detalles innecesarios en la ropa.
+
+Complejidad de diseño: baja.

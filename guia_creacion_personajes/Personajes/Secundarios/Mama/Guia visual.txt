@@ -1,0 +1,43 @@
+Identidad visual
+Personaje femenino de mediana edad, de apariencia maternal, cálida y sencilla. Su diseño transmite ternura, preocupación y cercanía.
+Anatomía y apariencia
+- Cabeza circular flotante, sin mordida, cuello, nariz ni orejas.
+- Piel clara de tonalidad cálida.
+- Cabello rubio miel.
+- Peinado recogido en un moño bajo.
+- Flequillo lateral y mechones simplificados.
+- Cuerpo estilizado con silueta femenina moderada.
+- Manos esféricas flotantes.
+- Zapatos flotantes.
+- Ojos negros pequeños y cejas suaves.
+Vestimenta
+- Blusa azul petróleo de manga larga.
+- Delantal azul grisáceo claro con bolsillo frontal y lazo lateral.
+- Falda sencilla gris oscuro.
+- Pantalones oscuros debajo de la falda.
+- Zapatos planos gris púrpura.
+- Cuello tipo A: interior de tela oscura, sin piel visible.
+- Pequeños detalles de desgaste doméstico en el delantal.
+Paleta de colores
+Piel
+#F8E1CE
+Cabello
+#D6A15C
+Blusa
+#3B6B7A
+Delantal
+#94B3BF
+Falda y pantalón
+#424652
+Zapatos
+#777084
+Tela interior
+#17283E
+
+Variantes visuales
+Categoría	Variantes
+Expresiones	Preocupada, ilusionada, esfuerzo, conmovida, sorprendida y fatigada
+Párpados	Abiertos, semicerrados y cerrados
+Manos	Relajadas, abiertas, sujetando y pinza
+Elementos faciales adicionales	Lágrimas y gotas de sudor
+Rasgos distintivos: cabello rubio recogido, delantal, lazo lateral y vestimenta azul petróleo.

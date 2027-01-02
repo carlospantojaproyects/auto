@@ -1,0 +1,42 @@
+Identidad visual
+Personaje masculino de mediana edad, de apariencia humilde y trabajadora. Su diseño transmite una personalidad tranquila, noble y ligeramente cansada.
+Anatomía y apariencia
+- Cabeza circular flotante, sin mordida, cuello, nariz ni orejas.
+- Piel morena de tonalidad media.
+- Cabello castaño oscuro y corto.
+- Bigote ancho de forma simplificada.
+- Cuerpo estilizado.
+- Manos esféricas flotantes.
+- Botas flotantes.
+- Postura habitualmente relajada, con hombros ligeramente caídos.
+Vestimenta
+- Gorra azul oscuro colocada hacia atrás.
+- Chamarra de trabajo azul grisácea con bolsillos frontales.
+- Camiseta interior gris.
+- Pantalón gris carbón.
+- Botas de trabajo cafés.
+- Pequeñas marcas de polvo y desgaste en la ropa.
+- Cuello de la vestimenta sin piel visible.
+Paleta de colores
+Piel
+#D19F77
+Cabello y bigote
+#523623
+Gorra
+#202732
+Chamarra
+#2B3645
+Pantalón
+#3D434E
+Camiseta
+#A3ADBA
+Botas
+#795635
+
+Variantes visuales
+Categoría	Variantes
+Expresiones	Cansado, ilusionado, esfuerzo, conmovido, sorprendido y preocupado
+Párpados	Abiertos, semicerrados y cerrados
+Manos	Relajadas, abiertas, sujetando y pinza
+Elementos faciales adicionales	Lágrimas y gotas de sudor
+Rasgos distintivos: bigote, gorra hacia atrás, chamarra de trabajo desgastada y botas cafés.

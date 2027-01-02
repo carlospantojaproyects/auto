@@ -1,0 +1,71 @@
+Dueño del almacén
+Identidad visual
+Personaje secundario masculino de edad madura, calvo y de complexión gruesa. Su apariencia transmite indiferencia, seriedad y una personalidad poco expresiva.
+
+Su silueta debe diferenciarse claramente de la del conserje, incluso sin accesorios.
+Anatomía y proporciones
+- Cabeza redondeada, completa y sin mordida.
+- Calvicie pronunciada en toda la parte superior.
+- Cabello oscuro con canas en los laterales.
+- Mejillas ligeramente abultadas.
+- Arrugas discretas en la frente.
+- Sin nariz ni orejas visibles.
+- Torso ancho y abdomen pronunciado.
+- Brazos gruesos.
+- Piernas relativamente cortas y anchas.
+- Manos circulares flotantes en reposo.
+- Zapatos flotantes, sin tobillos visibles.
+Excepción anatómica: la cabeza no tendrá separación visible respecto al torso. Descansará directamente sobre la ropa, sin incorporar un cuello de piel. Esta característica es exclusiva de su diseño y refuerza su complexión.
+Vestimenta
+- Camisa caqui de manga corta.
+- Chaleco de trabajo verde oliva oscuro.
+- Bolsillos frontales simplificados.
+- Interior del cuello oscuro, sin piel visible.
+- Pantalón gris marrón oscuro.
+- Cinturón marrón con hebilla metálica.
+- Zapatos de trabajo marrones.
+- Llavero oxidado sujeto al cinturón.
+Paleta cromática
+Piel
+#D69E74
+Cabello oscuro
+#453E38
+Canas
+#858585
+Camisa
+#9E8B61
+Chaleco
+#5D5A4C
+Pantalón
+#4F4B44
+Llaves oxidadas
+#A06434
+Calzado
+#49382D
+Contornos
+#0B1122
+
+Expresiones faciales
+- Neutro o inexpresivo.
+- Sospechoso.
+- Hastiado.
+Los ojos serán puntos negros, generalmente acompañados de párpados semicerrados. La boca será una línea corta, con variaciones mínimas. No requiere expresiones exageradas ni un repertorio emocional amplio.
+
+Estados de párpados: abierto, semicerrado y cerrado.
+Variantes de manos
+Tres variantes por cada mano:
+- Circular relajada.
+- Palma abierta.
+- Sujetando objetos.
+Variantes corporales
+- Postura neutra de pie.
+- Postura con brazos cruzados.
+La postura de brazos cruzados podrá utilizarse como una pieza corporal intercambiable para reducir la complejidad del rig.
+Accesorios independientes
+- Llave oxidada del almacén.
+- Llavero de cinturón.
+- Fajo de efectivo.
+Tratamiento gráfico
+Contornos gruesos, formas redondeadas, sombras suaves y volumen 2.5D. Priorizar la silueta ancha y la calvicie como elementos de identificación, por encima de los detalles de vestimenta.
+
+Complejidad de diseño: baja.

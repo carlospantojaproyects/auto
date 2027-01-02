@@ -1,0 +1,36 @@
+Identidad visual
+Personaje masculino adulto joven, de apariencia carismática y extrovertida. Su diseño es una parodia de un creador de contenido y presentador de espectáculos.
+Anatomía y apariencia
+- Cabeza circular flotante, sin mordida, cuello, nariz ni orejas.
+- Piel clara.
+- Cabello castaño claro, corto y ligeramente despeinado.
+- Barba pequeña tipo perilla.
+- Cuerpo delgado y estilizado.
+- Manos esféricas flotantes.
+- Calzado flotante.
+- Ojos negros pequeños y cejas expresivas.
+Vestimenta
+- Sombrero de campo color arena, removible.
+- Playera oversized negra de manga corta, sin logotipos.
+- Pantalón gris oscuro de corte recto.
+- Tenis blancos.
+- Escote con tela oscura, sin piel visible.
+Paleta de colores
+Piel
+#F5D2BB
+Cabello y barba
+#C5955E
+Sombrero
+#D5AB72
+Playera
+#1E232E
+Pantalón
+#454C5B
+
+Variantes visuales
+Categoría	Variantes
+Expresiones	Neutro, feliz, entusiasmado, serio y cansado
+Párpados	Abiertos, semicerrados y cerrados
+Manos	Relajadas, abiertas, señalando y sujetando
+Apariencia	Con sombrero y sin sombrero
+Rasgos distintivos: sombrero de campo, cabello despeinado, perilla y playera oversized.
